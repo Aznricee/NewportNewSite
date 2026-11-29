@@ -1,0 +1,195 @@
+{
+  "heading": "The Atmosphere of Newport Hotel",
+  "subheading": "Take a look at our rooms, lobby, reception and coffee point.",
+  "categories": [
+    {
+      "id": "rooms",
+      "title": "Rooms",
+      "initialVisible": 6,
+      "items": [
+        {
+          "title": "Single Standard",
+          "preview": "/images/rooms/single-1.webp",
+          "full": "/images/rooms/single-1.webp",
+          "alt": "Single Standard"
+        },
+        {
+          "title": "Single Standard",
+          "preview": "/images/rooms/single-2.webp",
+          "full": "/images/rooms/single-2.webp",
+          "alt": "Single Standard"
+        },
+        {
+          "title": "Small Double Room",
+          "preview": "/images/rooms/double-small-1.webp",
+          "full": "/images/rooms/double-small-1.webp",
+          "alt": "Small Double Room"
+        },
+        {
+          "title": "Small Double Room",
+          "preview": "/images/rooms/double-small-2.webp",
+          "full": "/images/rooms/double-small-2.webp",
+          "alt": "Small Double Room"
+        },
+        {
+          "title": "Standard Double Room",
+          "preview": "/images/rooms/double-1.webp",
+          "full": "/images/rooms/double-1.webp",
+          "alt": "Standard Double Room"
+        },
+        {
+          "title": "Standard Double Room",
+          "preview": "/images/rooms/double-2.webp",
+          "full": "/images/rooms/double-2.webp",
+          "alt": "Standard Double Room"
+        },
+        {
+          "title": "Superior Double Room",
+          "preview": "/images/rooms/double-plus-1.webp",
+          "full": "/images/rooms/double-plus-1.webp",
+          "alt": "Superior Double Room"
+        },
+        {
+          "title": "Superior Double Room",
+          "preview": "/images/rooms/double-plus-2.webp",
+          "full": "/images/rooms/double-plus-2.webp",
+          "alt": "Superior Double Room"
+        },
+        {
+          "title": "Standard Apartments",
+          "preview": "/images/rooms/apartments-1.webp",
+          "full": "/images/rooms/apartments-1.webp",
+          "alt": "Standard Apartments"
+        },
+        {
+          "title": "Standard Apartments",
+          "preview": "/images/rooms/apartments-2.webp",
+          "full": "/images/rooms/apartments-2.webp",
+          "alt": "Standard Apartments"
+        },
+        {
+          "title": "Standard Family Room",
+          "preview": "/images/rooms/family-1.webp",
+          "full": "/images/rooms/family-1.webp",
+          "alt": "Standard Family Room"
+        },
+        {
+          "title": "Standard Family Room",
+          "preview": "/images/rooms/family-2.webp",
+          "full": "/images/rooms/family-2.webp",
+          "alt": "Standard Family Room"
+        },
+        {
+          "title": "Family Junior Suite",
+          "preview": "/images/rooms/family-semi-lux-1.webp",
+          "full": "/images/rooms/family-semi-lux-1.webp",
+          "alt": "Family Junior Suite"
+        },
+        {
+          "title": "Family Junior Suite",
+          "preview": "/images/rooms/family-semi-lux-2.webp",
+          "full": "/images/rooms/family-semi-lux-2.webp",
+          "alt": "Family Junior Suite"
+        },
+        {
+          "title": "Family Suite",
+          "preview": "/images/rooms/lux-1.webp",
+          "full": "/images/rooms/lux-1.webp",
+          "alt": "Family Suite"
+        },
+        {
+          "title": "Family Suite",
+          "preview": "/images/rooms/lux-2.webp",
+          "full": "/images/rooms/lux-2.webp",
+          "alt": "Family Suite"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": "Lobby & Interior",
+      "initialVisible": 3,
+      "items": [
+        {
+          "title": "Newport Hotel facade",
+          "preview": "/images/hotel/facade.webp",
+          "full": "/images/hotel/facade.webp",
+          "alt": "Newport Hotel facade"
+        },
+        {
+          "title": "Hotel entrance",
+          "preview": "/images/hotel/entrance.webp",
+          "full": "/images/hotel/entrance.webp",
+          "alt": "Hotel entrance"
+        },
+        {
+          "title": "Reception desk",
+          "preview": "/images/hotel/reception.webp",
+          "full": "/images/hotel/reception.webp",
+          "alt": "Reception desk"
+        },
+        {
+          "title": "Lobby and waiting area",
+          "preview": "/images/hotel/lobby.webp",
+          "full": "/images/hotel/lobby.webp",
+          "alt": "Lobby and waiting area"
+        },
+        {
+          "title": "Hotel corridor",
+          "preview": "/images/hotel/corridor-1.webp",
+          "full": "/images/hotel/corridor-1.webp",
+          "alt": "Hotel corridor"
+        },
+        {
+          "title": "Hotel corridor",
+          "preview": "/images/hotel/corridor-2.webp",
+          "full": "/images/hotel/corridor-2.webp",
+          "alt": "Hotel corridor"
+        },
+        {
+          "title": "Scandinavian interior",
+          "preview": "/images/hotel/interior-1.webp",
+          "full": "/images/hotel/interior-1.webp",
+          "alt": "Scandinavian interior"
+        },
+        {
+          "title": "Interior details",
+          "preview": "/images/hotel/interior-2.webp",
+          "full": "/images/hotel/interior-2.webp",
+          "alt": "Interior details"
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "title": "Coffee",
+      "initialVisible": 3,
+      "items": [
+        {
+          "title": "Coffee point at the reception",
+          "preview": "/images/hotel/coffee-point.webp",
+          "full": "/images/hotel/coffee-point.webp",
+          "alt": "Coffee point at the reception"
+        },
+        {
+          "title": "Americano",
+          "preview": "/images/hotel/coffee-americano.webp",
+          "full": "/images/hotel/coffee-americano.webp",
+          "alt": "Americano"
+        },
+        {
+          "title": "Cappuccino",
+          "preview": "/images/hotel/coffee-cappuccino.webp",
+          "full": "/images/hotel/coffee-cappuccino.webp",
+          "alt": "Cappuccino"
+        },
+        {
+          "title": "Latte",
+          "preview": "/images/hotel/coffee-latte.webp",
+          "full": "/images/hotel/coffee-latte.webp",
+          "alt": "Latte"
+        }
+      ]
+    }
+  ]
+}

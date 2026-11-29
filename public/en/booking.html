@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Room at Newport Hotel Dnipro — Online Reservation</title>
+    <meta name="description" content="Online room booking at Newport Hotel, 66a Starokozatska St., Dnipro. Fast confirmation by the duty manager.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f4a259">
+    <link rel="canonical" href="https://newport.dp.ua/en/booking">
+    <link rel="alternate" hreflang="uk" href="https://newport.dp.ua/booking">
+    <link rel="alternate" hreflang="en" href="https://newport.dp.ua/en/booking">
+    <link rel="alternate" hreflang="x-default" href="https://newport.dp.ua/booking">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Newport Hotel">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:title" content="Booking — Newport Hotel">
+    <meta property="og:description" content="Send a booking request and the manager will confirm it shortly.">
+    <meta property="og:url" content="https://newport.dp.ua/en/booking">
+    <meta property="og:image" content="https://newport.dp.ua/images/hotel/entrance.webp">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/icon.png">
+    <link rel="preload" href="/fonts/Montserrat-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/layout.js" defer></script>
+    <script src="/booking.js" defer></script>
+</head>
+
+<body>
+    <site-header></site-header>
+
+    <main class="booking-page">
+        <div class="container">
+            <header class="page-header">
+                <span class="page-eyebrow">ONLINE BOOKING</span>
+                <h1 class="page-title">Book your stay at Newport</h1>
+                <p class="page-lead">Fill in the request and the duty manager will check availability and contact you to confirm the booking.</p>
+            </header>
+
+            <div class="booking-container-card">
+                <div id="form-status-box" class="form-status" role="status" aria-live="polite"></div>
+
+                <form id="booking-form" novalidate>
+                    <div class="booking-grid">
+                        <div>
+                            <label class="field-label" for="guest-last-name">Last name *</label>
+                            <input class="field-input" type="text" id="guest-last-name" name="lastName" autocomplete="family-name" maxlength="80" required placeholder="Smith">
+                        </div>
+                        <div>
+                            <label class="field-label" for="guest-first-name">First name *</label>
+                            <input class="field-input" type="text" id="guest-first-name" name="firstName" autocomplete="given-name" maxlength="80" required placeholder="John">
+                        </div>
+                        <div>
+                            <label class="field-label" for="guest-phone">Phone number *</label>
+                            <input class="field-input" type="tel" id="guest-phone" name="phone" autocomplete="tel" maxlength="25" pattern="[0-9+()\s-]{9,25}" required placeholder="+380 95 000 00 00">
+                        </div>
+                        <div>
+                            <label class="field-label" for="guests-count">Number of guests *</label>
+                            <select class="field-select" id="guests-count" name="guests" required>
+                                <option value="1">1 guest</option>
+                                <option value="2" selected>2 guests</option>
+                                <option value="3">3 guests</option>
+                                <option value="4">4 guests</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="field-label" for="checkin-date">Check-in date *</label>
+                            <input class="field-input" type="date" id="checkin-date" name="checkin" required>
+                        </div>
+                        <div>
+                            <label class="field-label" for="checkout-date">Check-out date *</label>
+                            <input class="field-input" type="date" id="checkout-date" name="checkout" required>
+                        </div>
+                        <div class="field-full">
+                            <label class="field-label" for="room-select">Room category *</label>
+                            <select class="field-select" id="room-select" name="room" required>
+                                <option value="">Choose a category...</option>
+                                <option value="single">Single Standard</option>
+                                <option value="double-small">Small Double Room</option>
+                                <option value="double">Standard Double Room</option>
+                                <option value="double-plus">Superior Double Room</option>
+                                <option value="apartments">Standard Apartments</option>
+                                <option value="family">Standard Family Room</option>
+                                <option value="family-semi-lux">Family Junior Suite</option>
+                                <option value="lux">Family Suite</option>
+                                <option value="other">Other / I need advice</option>
+                            </select>
+                            <p class="booking-capacity-note" id="capacity-note" hidden></p>
+                        </div>
+                        <div class="field-full price-summary" id="price-summary-container">
+                            <div class="price-summary-row">
+                                <span class="price-summary-label">Estimated cost (<span id="calc-nights-count">0</span>):</span>
+                                <span class="price-summary-total" id="calc-total-price">0</span>
+                            </div>
+                            <p class="price-summary-note">For family categories the rate depends on the number of guests: 1–2 guests or 3–4 guests.</p>
+                            <p class="price-summary-note">* A tourist tax may be charged additionally in accordance with the Tax Code of Ukraine.</p>
+                        </div>
+                        <div class="field-full">
+                            <label class="field-label" for="guest-wishes">Comments and special requests</label>
+                            <textarea class="field-textarea" id="guest-wishes" name="wishes" maxlength="1000" placeholder="Estimated arrival time, extra amenities or your questions..."></textarea>
+                        </div>
+                        <div class="field-full">
+                            <label class="booking-rules-check">
+                                <input type="checkbox" id="rules-agree" required>
+                                <span>I agree to the <a href="/en/rules" target="_blank">hotel rules</a> and to data processing under the <a href="/en/privacy" target="_blank">privacy policy</a>.</span>
+                            </label>
+                        </div>
+                        <div class="field-full">
+                            <label class="booking-rules-check">
+                                <input type="checkbox" id="confirmation-agree" required>
+                                <span>I understand that the request is preliminary and becomes valid only after confirmation by the hotel.</span>
+                            </label>
+                        </div>
+                        <div class="honeypot-field" aria-hidden="true">
+                            <label for="user-website">Website</label>
+                            <input type="text" id="user-website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
+                        <div class="field-full">
+                            <button type="submit" id="submit-btn" class="btn-submit">Send booking request</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <site-footer></site-footer>
+</body>
+
+</html>

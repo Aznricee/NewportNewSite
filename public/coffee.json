@@ -1,0 +1,48 @@
+{
+  "hours": "07:00–24:00",
+  "currency": {
+    "uk": "грн",
+    "en": "UAH"
+  },
+  "items": [
+    {
+      "id": "americano",
+      "price": null,
+      "image": "/images/hotel/coffee-americano.webp",
+      "name": {
+        "uk": "Американо",
+        "en": "Americano"
+      },
+      "description": {
+        "uk": "Класичний чорний кава-напій з насиченим смаком та м'якою гірчинкою.",
+        "en": "Classic black coffee with a rich taste and a gentle bitterness."
+      }
+    },
+    {
+      "id": "cappuccino",
+      "price": null,
+      "image": "/images/hotel/coffee-cappuccino.webp",
+      "name": {
+        "uk": "Капучино",
+        "en": "Cappuccino"
+      },
+      "description": {
+        "uk": "Еспресо з гарячим молоком та ніжною молочною пінкою.",
+        "en": "Espresso with hot milk and a delicate milk foam."
+      }
+    },
+    {
+      "id": "latte",
+      "price": null,
+      "image": "/images/hotel/coffee-latte.webp",
+      "name": {
+        "uk": "Лате",
+        "en": "Latte"
+      },
+      "description": {
+        "uk": "М'який кавовий напій з великою кількістю молока та легкою пінкою.",
+        "en": "A mild coffee drink with plenty of milk and a light foam."
+      }
+    }
+  ]
+}

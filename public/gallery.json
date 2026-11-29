@@ -1,0 +1,195 @@
+{
+  "heading": "Атмосфера готелю Newport",
+  "subheading": "Ознайомтеся з номерами, холом, рецепцією та кавовою зоною готелю.",
+  "categories": [
+    {
+      "id": "rooms",
+      "title": "Номери",
+      "initialVisible": 6,
+      "items": [
+        {
+          "title": "Стандарт одномісний",
+          "preview": "/images/rooms/single-1.webp",
+          "full": "/images/rooms/single-1.webp",
+          "alt": "Стандарт одномісний"
+        },
+        {
+          "title": "Стандарт одномісний",
+          "preview": "/images/rooms/single-2.webp",
+          "full": "/images/rooms/single-2.webp",
+          "alt": "Стандарт одномісний"
+        },
+        {
+          "title": "Невеликий двомісний номер",
+          "preview": "/images/rooms/double-small-1.webp",
+          "full": "/images/rooms/double-small-1.webp",
+          "alt": "Невеликий двомісний номер"
+        },
+        {
+          "title": "Невеликий двомісний номер",
+          "preview": "/images/rooms/double-small-2.webp",
+          "full": "/images/rooms/double-small-2.webp",
+          "alt": "Невеликий двомісний номер"
+        },
+        {
+          "title": "Стандартний двомісний номер",
+          "preview": "/images/rooms/double-1.webp",
+          "full": "/images/rooms/double-1.webp",
+          "alt": "Стандартний двомісний номер"
+        },
+        {
+          "title": "Стандартний двомісний номер",
+          "preview": "/images/rooms/double-2.webp",
+          "full": "/images/rooms/double-2.webp",
+          "alt": "Стандартний двомісний номер"
+        },
+        {
+          "title": "Двомісний покращений номер",
+          "preview": "/images/rooms/double-plus-1.webp",
+          "full": "/images/rooms/double-plus-1.webp",
+          "alt": "Двомісний покращений номер"
+        },
+        {
+          "title": "Двомісний покращений номер",
+          "preview": "/images/rooms/double-plus-2.webp",
+          "full": "/images/rooms/double-plus-2.webp",
+          "alt": "Двомісний покращений номер"
+        },
+        {
+          "title": "Стандартні апартаменти",
+          "preview": "/images/rooms/apartments-1.webp",
+          "full": "/images/rooms/apartments-1.webp",
+          "alt": "Стандартні апартаменти"
+        },
+        {
+          "title": "Стандартні апартаменти",
+          "preview": "/images/rooms/apartments-2.webp",
+          "full": "/images/rooms/apartments-2.webp",
+          "alt": "Стандартні апартаменти"
+        },
+        {
+          "title": "Стандартний сімейний номер",
+          "preview": "/images/rooms/family-1.webp",
+          "full": "/images/rooms/family-1.webp",
+          "alt": "Стандартний сімейний номер"
+        },
+        {
+          "title": "Стандартний сімейний номер",
+          "preview": "/images/rooms/family-2.webp",
+          "full": "/images/rooms/family-2.webp",
+          "alt": "Стандартний сімейний номер"
+        },
+        {
+          "title": "Сімейний напівлюкс",
+          "preview": "/images/rooms/family-semi-lux-1.webp",
+          "full": "/images/rooms/family-semi-lux-1.webp",
+          "alt": "Сімейний напівлюкс"
+        },
+        {
+          "title": "Сімейний напівлюкс",
+          "preview": "/images/rooms/family-semi-lux-2.webp",
+          "full": "/images/rooms/family-semi-lux-2.webp",
+          "alt": "Сімейний напівлюкс"
+        },
+        {
+          "title": "Сімейний люкс",
+          "preview": "/images/rooms/lux-1.webp",
+          "full": "/images/rooms/lux-1.webp",
+          "alt": "Сімейний люкс"
+        },
+        {
+          "title": "Сімейний люкс",
+          "preview": "/images/rooms/lux-2.webp",
+          "full": "/images/rooms/lux-2.webp",
+          "alt": "Сімейний люкс"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": "Хол та інтер'єр",
+      "initialVisible": 3,
+      "items": [
+        {
+          "title": "Фасад готелю Newport",
+          "preview": "/images/hotel/facade.webp",
+          "full": "/images/hotel/facade.webp",
+          "alt": "Фасад готелю Newport"
+        },
+        {
+          "title": "Вхід до готелю",
+          "preview": "/images/hotel/entrance.webp",
+          "full": "/images/hotel/entrance.webp",
+          "alt": "Вхід до готелю"
+        },
+        {
+          "title": "Рецепція",
+          "preview": "/images/hotel/reception.webp",
+          "full": "/images/hotel/reception.webp",
+          "alt": "Рецепція"
+        },
+        {
+          "title": "Хол та зона очікування",
+          "preview": "/images/hotel/lobby.webp",
+          "full": "/images/hotel/lobby.webp",
+          "alt": "Хол та зона очікування"
+        },
+        {
+          "title": "Коридор готелю",
+          "preview": "/images/hotel/corridor-1.webp",
+          "full": "/images/hotel/corridor-1.webp",
+          "alt": "Коридор готелю"
+        },
+        {
+          "title": "Коридор готелю",
+          "preview": "/images/hotel/corridor-2.webp",
+          "full": "/images/hotel/corridor-2.webp",
+          "alt": "Коридор готелю"
+        },
+        {
+          "title": "Скандинавський інтер'єр",
+          "preview": "/images/hotel/interior-1.webp",
+          "full": "/images/hotel/interior-1.webp",
+          "alt": "Скандинавський інтер'єр"
+        },
+        {
+          "title": "Деталі інтер'єру",
+          "preview": "/images/hotel/interior-2.webp",
+          "full": "/images/hotel/interior-2.webp",
+          "alt": "Деталі інтер'єру"
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "title": "Кава",
+      "initialVisible": 3,
+      "items": [
+        {
+          "title": "Кавова зона на рецепції",
+          "preview": "/images/hotel/coffee-point.webp",
+          "full": "/images/hotel/coffee-point.webp",
+          "alt": "Кавова зона на рецепції"
+        },
+        {
+          "title": "Американо",
+          "preview": "/images/hotel/coffee-americano.webp",
+          "full": "/images/hotel/coffee-americano.webp",
+          "alt": "Американо"
+        },
+        {
+          "title": "Капучино",
+          "preview": "/images/hotel/coffee-cappuccino.webp",
+          "full": "/images/hotel/coffee-cappuccino.webp",
+          "alt": "Капучино"
+        },
+        {
+          "title": "Лате",
+          "preview": "/images/hotel/coffee-latte.webp",
+          "full": "/images/hotel/coffee-latte.webp",
+          "alt": "Лате"
+        }
+      ]
+    }
+  ]
+}

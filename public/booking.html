@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Забронювати номер у готелі Newport у Дніпрі онлайн</title>
+    <meta name="description" content="Онлайн-бронювання номерів у готелі Newport, м. Дніпро, вул. Староказацька, 66а. Швидке підтвердження адміністратором.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f4a259">
+    <link rel="canonical" href="https://newport.dp.ua/booking">
+    <link rel="alternate" hreflang="uk" href="https://newport.dp.ua/booking">
+    <link rel="alternate" hreflang="en" href="https://newport.dp.ua/en/booking">
+    <link rel="alternate" hreflang="x-default" href="https://newport.dp.ua/booking">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Newport Hotel">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:title" content="Бронювання — Newport Hotel">
+    <meta property="og:description" content="Залиште заявку на бронювання, і адміністратор підтвердить її найближчим часом.">
+    <meta property="og:url" content="https://newport.dp.ua/booking">
+    <meta property="og:image" content="https://newport.dp.ua/images/hotel/entrance.webp">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/icon.png">
+    <link rel="preload" href="/fonts/Montserrat-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/layout.js" defer></script>
+    <script src="/booking.js" defer></script>
+</head>
+
+<body>
+    <site-header></site-header>
+
+    <main class="booking-page">
+        <div class="container">
+            <header class="page-header">
+                <span class="page-eyebrow">БРОНЮВАННЯ ОНЛАЙН</span>
+                <h1 class="page-title">Замовити перебування у Newport</h1>
+                <p class="page-lead">Заповніть заявку, і черговий адміністратор перевірить наявність номерів та зв'яжеться з вами для підтвердження броні.</p>
+            </header>
+
+            <div class="booking-container-card">
+                <div id="form-status-box" class="form-status" role="status" aria-live="polite"></div>
+
+                <form id="booking-form" novalidate>
+                    <div class="booking-grid">
+                        <div>
+                            <label class="field-label" for="guest-last-name">Прізвище *</label>
+                            <input class="field-input" type="text" id="guest-last-name" name="lastName" autocomplete="family-name" maxlength="80" required placeholder="Шевченко">
+                        </div>
+                        <div>
+                            <label class="field-label" for="guest-first-name">Ім'я *</label>
+                            <input class="field-input" type="text" id="guest-first-name" name="firstName" autocomplete="given-name" maxlength="80" required placeholder="Олександр">
+                        </div>
+                        <div>
+                            <label class="field-label" for="guest-phone">Номер телефону *</label>
+                            <input class="field-input" type="tel" id="guest-phone" name="phone" autocomplete="tel" maxlength="25" pattern="[0-9+()\s-]{9,25}" required placeholder="+380 95 000 00 00">
+                        </div>
+                        <div>
+                            <label class="field-label" for="guests-count">Кількість гостей *</label>
+                            <select class="field-select" id="guests-count" name="guests" required>
+                                <option value="1">1 гість</option>
+                                <option value="2" selected>2 гостя</option>
+                                <option value="3">3 гостя</option>
+                                <option value="4">4 гостя</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="field-label" for="checkin-date">Дата заїзду *</label>
+                            <input class="field-input" type="date" id="checkin-date" name="checkin" required>
+                        </div>
+                        <div>
+                            <label class="field-label" for="checkout-date">Дата виїзду *</label>
+                            <input class="field-input" type="date" id="checkout-date" name="checkout" required>
+                        </div>
+                        <div class="field-full">
+                            <label class="field-label" for="room-select">Категорія номера *</label>
+                            <select class="field-select" id="room-select" name="room" required>
+                                <option value="">Оберіть категорію...</option>
+                                <option value="single">Стандарт одномісний</option>
+                                <option value="double-small">Невеликий двомісний з одним ліжком</option>
+                                <option value="double">Стандартний двомісний з одним ліжком</option>
+                                <option value="double-plus">Двомісний покращений</option>
+                                <option value="apartments">Стандартні апартаменти</option>
+                                <option value="family">Стандартний сімейний</option>
+                                <option value="family-semi-lux">Сімейний напівлюкс</option>
+                                <option value="lux">Сімейний люкс</option>
+                                <option value="other">Інше / Потрібна консультація</option>
+                            </select>
+                            <p class="booking-capacity-note" id="capacity-note" hidden></p>
+                        </div>
+                        <div class="field-full price-summary" id="price-summary-container">
+                            <div class="price-summary-row">
+                                <span class="price-summary-label">Орієнтовна вартість (<span id="calc-nights-count">0</span>):</span>
+                                <span class="price-summary-total" id="calc-total-price">0</span>
+                            </div>
+                            <p class="price-summary-note">Для сімейних категорій вартість залежить від кількості гостей: 1–2 або 3–4 особи.</p>
+                            <p class="price-summary-note">* Додатково може нараховуватися туристичний збір відповідно до Податкового кодексу України.</p>
+                        </div>
+                        <div class="field-full">
+                            <label class="field-label" for="guest-wishes">Коментарі та особливі побажання</label>
+                            <textarea class="field-textarea" id="guest-wishes" name="wishes" maxlength="1000" placeholder="Орієнтовний час прибуття, додаткові зручності або ваші запитання..."></textarea>
+                        </div>
+                        <div class="field-full">
+                            <label class="booking-rules-check">
+                                <input type="checkbox" id="rules-agree" required>
+                                <span>Я погоджуюся з <a href="/rules" target="_blank">правилами готелю</a> та обробкою даних згідно з <a href="/privacy" target="_blank">політикою конфіденційності</a>.</span>
+                            </label>
+                        </div>
+                        <div class="field-full">
+                            <label class="booking-rules-check">
+                                <input type="checkbox" id="confirmation-agree" required>
+                                <span>Я розумію, що заявка є попередньою та вважається дійсною лише після підтвердження адміністрацією готелю.</span>
+                            </label>
+                        </div>
+                        <div class="honeypot-field" aria-hidden="true">
+                            <label for="user-website">Website</label>
+                            <input type="text" id="user-website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
+                        <div class="field-full">
+                            <button type="submit" id="submit-btn" class="btn-submit">Надіслати заявку на бронювання</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <site-footer></site-footer>
+</body>
+
+</html>

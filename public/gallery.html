@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фотогалерея готелю Newport у Дніпрі — номери та інтер'єр</title>
+    <meta name="description" content="Фото номерів, холу, рецепції та кавової зони готелю Newport у центрі Дніпра.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f4a259">
+    <link rel="canonical" href="https://newport.dp.ua/gallery">
+    <link rel="alternate" hreflang="uk" href="https://newport.dp.ua/gallery">
+    <link rel="alternate" hreflang="en" href="https://newport.dp.ua/en/gallery">
+    <link rel="alternate" hreflang="x-default" href="https://newport.dp.ua/gallery">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Newport Hotel">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:title" content="Галерея — Newport Hotel">
+    <meta property="og:description" content="Подивіться, як виглядають номери та простори готелю Newport.">
+    <meta property="og:url" content="https://newport.dp.ua/gallery">
+    <meta property="og:image" content="https://newport.dp.ua/images/hotel/entrance.webp">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/icon.png">
+    <link rel="preload" href="/fonts/Montserrat-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/layout.js" defer></script>
+    <script src="/gallery.js" defer></script>
+</head>
+
+<body>
+    <site-header></site-header>
+
+    <main class="gallery-page">
+        <div class="container">
+            <header class="page-header">
+                <span class="page-eyebrow">ФОТОГАЛЕРЕЯ</span>
+                <h1 class="page-title" id="gallery-heading">Атмосфера готелю Newport</h1>
+                <p class="page-lead" id="gallery-subheading">Ознайомтеся з номерами, холом, рецепцією та кавовою зоною готелю.</p>
+            </header>
+            <div class="gallery-filters" id="gallery-filters"></div>
+            <div id="gallery-sections-container"></div>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Закрити">&times;</button>
+        <div class="lightbox-content">
+            <img alt="" class="lightbox-img" id="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <site-footer></site-footer>
+</body>
+
+</html>

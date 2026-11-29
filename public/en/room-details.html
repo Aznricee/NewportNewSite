@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Details & Amenities at Newport Hotel in Dnipro</title>
+    <meta name="description" content="Detailed room description at Newport Hotel: size, capacity, bed type, amenities and rates.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f4a259">
+    <link rel="canonical" href="https://newport.dp.ua/en/room-details">
+    <link rel="alternate" hreflang="uk" href="https://newport.dp.ua/room-details">
+    <link rel="alternate" hreflang="en" href="https://newport.dp.ua/en/room-details">
+    <link rel="alternate" hreflang="x-default" href="https://newport.dp.ua/room-details">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Newport Hotel">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:title" content="Room — Newport Hotel">
+    <meta property="og:description" content="Photos, amenities and rates of rooms at Newport Hotel in central Dnipro.">
+    <meta property="og:url" content="https://newport.dp.ua/en/room-details">
+    <meta property="og:image" content="https://newport.dp.ua/images/rooms/double-1.webp">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/icon.png">
+    <link rel="preload" href="/fonts/Montserrat-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/layout.js" defer></script>
+    <script src="/room-details.js" defer></script>
+</head>
+
+<body>
+    <site-header></site-header>
+
+    <main class="room-details-page">
+        <div class="container">
+            <nav class="details-breadcrumbs">
+                <a href="/en/rooms">← All rooms</a>
+            </nav>
+
+            <div id="details-loading" class="details-loading">
+                <p>Loading room information...</p>
+            </div>
+
+            <div id="details-error" class="details-error" style="display: none;">
+                <h2 class="section-title">Room not found</h2>
+                <p class="content-text">The category may have changed or the link is invalid.</p>
+                <a href="/en/rooms" class="about-button">Back to all rooms</a>
+            </div>
+
+            <article id="details-content" class="details-wrapper" style="display: none;">
+                <header class="details-header">
+                    <span class="page-eyebrow" id="room-category-badge">ROOM CATEGORY</span>
+                    <h1 class="page-title" id="room-title"></h1>
+                    <p class="page-lead details-short-lead" id="room-short-desc"></p>
+                </header>
+
+                <div class="details-gallery-section">
+                    <div class="details-main-image-wrap">
+                        <button type="button" class="details-nav-arrow details-nav-prev" id="details-prev-btn" aria-label="Previous photo">&#8592;</button>
+                        <img id="main-view-image" alt="Room photo" class="details-main-img">
+                        <button type="button" class="details-nav-arrow details-nav-next" id="details-next-btn" aria-label="Next photo">&#8594;</button>
+                    </div>
+                    <div class="details-thumbnails" id="gallery-thumbs" aria-label="Room photo thumbnails"></div>
+                </div>
+
+                <div class="details-quick-specs">
+                    <div class="spec-card">
+                        <span class="spec-title">Capacity</span>
+                        <strong class="spec-value" id="spec-capacity">—</strong>
+                    </div>
+                    <div class="spec-card">
+                        <span class="spec-title">Room size</span>
+                        <strong class="spec-value" id="spec-area">—</strong>
+                    </div>
+                    <div class="spec-card">
+                        <span class="spec-title">Bed type</span>
+                        <strong class="spec-value" id="spec-bed">—</strong>
+                    </div>
+                    <div class="spec-card">
+                        <span class="spec-title">Rate per night</span>
+                        <strong class="spec-value spec-price" id="spec-price">—</strong>
+                        <p class="details-price-variants" id="spec-price-variants" hidden></p>
+                    </div>
+                </div>
+
+                <div class="details-grid-body">
+                    <div class="details-main-text">
+                        <section class="details-section">
+                            <h2 class="section-title">Room description</h2>
+                            <p class="content-text" id="room-full-description"></p>
+                        </section>
+                        <section class="details-section">
+                            <h2 class="section-title">Amenities and equipment</h2>
+                            <ul class="details-amenities-list" id="room-amenities"></ul>
+                        </section>
+                    </div>
+
+                    <aside class="details-sidebar">
+                        <div class="details-booking-card">
+                            <h3 class="block-title">Book this room</h3>
+                            <p class="content-text">Choose your dates and the duty manager will confirm availability.</p>
+                            <div class="sidebar-price-row">
+                                <span class="sidebar-price" id="sidebar-price-val">—</span>
+                                <span class="sidebar-period">/ night</span>
+                            </div>
+                            <p class="details-price-variants" id="sidebar-price-variants" hidden></p>
+                            <a href="/en/booking" id="book-room-btn" class="btn-submit details-book-action">Go to booking</a>
+                            <div class="sidebar-phone-box">
+                                <span>Or call the reception:</span>
+                                <a href="tel:+380563755575">+38 056 375 55 75</a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">&times;</button>
+        <button type="button" class="lightbox-nav-arrow lightbox-prev" id="lightbox-prev-btn" aria-label="Previous photo">&#8592;</button>
+        <div class="lightbox-content">
+            <img alt="" class="lightbox-img" id="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+        <button type="button" class="lightbox-nav-arrow lightbox-next" id="lightbox-next-btn" aria-label="Next photo">&#8594;</button>
+    </div>
+
+    <site-footer></site-footer>
+</body>
+
+</html>

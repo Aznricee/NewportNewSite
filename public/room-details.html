@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Номер у готелі Newport у Дніпрі — опис, площа та зручності</title>
+    <meta name="description" content="Детальний опис номера готелю Newport: площа, місткість, тип ліжка, оснащення та вартість проживання.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f4a259">
+    <link rel="canonical" href="https://newport.dp.ua/room-details">
+    <link rel="alternate" hreflang="uk" href="https://newport.dp.ua/room-details">
+    <link rel="alternate" hreflang="en" href="https://newport.dp.ua/en/room-details">
+    <link rel="alternate" hreflang="x-default" href="https://newport.dp.ua/room-details">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Newport Hotel">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:title" content="Номер — Newport Hotel">
+    <meta property="og:description" content="Фото, оснащення та ціни номерів готелю Newport у центрі Дніпра.">
+    <meta property="og:url" content="https://newport.dp.ua/room-details">
+    <meta property="og:image" content="https://newport.dp.ua/images/rooms/double-1.webp">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/icon.png">
+    <link rel="preload" href="/fonts/Montserrat-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/layout.js" defer></script>
+    <script src="/room-details.js" defer></script>
+</head>
+
+<body>
+    <site-header></site-header>
+
+    <main class="room-details-page">
+        <div class="container">
+            <nav class="details-breadcrumbs">
+                <a href="/rooms">← Усі номери</a>
+            </nav>
+
+            <div id="details-loading" class="details-loading">
+                <p>Завантаження інформації про номер...</p>
+            </div>
+
+            <div id="details-error" class="details-error" style="display: none;">
+                <h2 class="section-title">Номер не знайдено</h2>
+                <p class="content-text">Можливо, категорію було змінено або посилання недійсне.</p>
+                <a href="/rooms" class="about-button">Повернутися до номерів</a>
+            </div>
+
+            <article id="details-content" class="details-wrapper" style="display: none;">
+                <header class="details-header">
+                    <span class="page-eyebrow" id="room-category-badge">КАТЕГОРІЯ НОМЕРА</span>
+                    <h1 class="page-title" id="room-title"></h1>
+                    <p class="page-lead details-short-lead" id="room-short-desc"></p>
+                </header>
+
+                <div class="details-gallery-section">
+                    <div class="details-main-image-wrap">
+                        <button type="button" class="details-nav-arrow details-nav-prev" id="details-prev-btn" aria-label="Попереднє фото">&#8592;</button>
+                        <img id="main-view-image" alt="Фото номера" class="details-main-img">
+                        <button type="button" class="details-nav-arrow details-nav-next" id="details-next-btn" aria-label="Наступне фото">&#8594;</button>
+                    </div>
+                    <div class="details-thumbnails" id="gallery-thumbs" aria-label="Мініатюри фото номера"></div>
+                </div>
+
+                <div class="details-quick-specs">
+                    <div class="spec-card">
+                        <span class="spec-title">Місткість</span>
+                        <strong class="spec-value" id="spec-capacity">—</strong>
+                    </div>
+                    <div class="spec-card">
+                        <span class="spec-title">Площа номера</span>
+                        <strong class="spec-value" id="spec-area">—</strong>
+                    </div>
+                    <div class="spec-card">
+                        <span class="spec-title">Тип ліжка</span>
+                        <strong class="spec-value" id="spec-bed">—</strong>
+                    </div>
+                    <div class="spec-card">
+                        <span class="spec-title">Вартість проживання</span>
+                        <strong class="spec-value spec-price" id="spec-price">—</strong>
+                        <p class="details-price-variants" id="spec-price-variants" hidden></p>
+                    </div>
+                </div>
+
+                <div class="details-grid-body">
+                    <div class="details-main-text">
+                        <section class="details-section">
+                            <h2 class="section-title">Опис номера</h2>
+                            <p class="content-text" id="room-full-description"></p>
+                        </section>
+                        <section class="details-section">
+                            <h2 class="section-title">Оснащення номера</h2>
+                            <ul class="details-amenities-list" id="room-amenities"></ul>
+                        </section>
+                    </div>
+
+                    <aside class="details-sidebar">
+                        <div class="details-booking-card">
+                            <h3 class="block-title">Забронювати цей номер</h3>
+                            <p class="content-text">Оберіть дати, і черговий адміністратор підтвердить наявність номера.</p>
+                            <div class="sidebar-price-row">
+                                <span class="sidebar-price" id="sidebar-price-val">—</span>
+                                <span class="sidebar-period">/ доба</span>
+                            </div>
+                            <p class="details-price-variants" id="sidebar-price-variants" hidden></p>
+                            <a href="/booking" id="book-room-btn" class="btn-submit details-book-action">Перейти до бронювання</a>
+                            <div class="sidebar-phone-box">
+                                <span>Або зателефонуйте на рецепцію:</span>
+                                <a href="tel:+380563755575">+38 056 375 55 75</a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Закрити">&times;</button>
+        <button type="button" class="lightbox-nav-arrow lightbox-prev" id="lightbox-prev-btn" aria-label="Попереднє фото">&#8592;</button>
+        <div class="lightbox-content">
+            <img alt="" class="lightbox-img" id="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+        <button type="button" class="lightbox-nav-arrow lightbox-next" id="lightbox-next-btn" aria-label="Наступне фото">&#8594;</button>
+    </div>
+
+    <site-footer></site-footer>
+</body>
+
+</html>

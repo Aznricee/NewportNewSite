@@ -1,0 +1,327 @@
+{
+  "title": "Rooms at Newport",
+  "currency": "UAH",
+  "pricePeriod": "night",
+  "commonTitle": "Standard room amenities",
+  "commonDescription": "All rooms at Newport Hotel are equipped with everything you need for a comfortable rest and work:",
+  "commonFeatures": [
+    "Private bathroom with shower cabin and IKEA accessories",
+    "Air conditioning with cooling and heating",
+    "Free Wi-Fi and high-speed wired internet",
+    "LED TV Full HD with digital terrestrial channels",
+    "Minibar and in-room safe",
+    "Welcome kit: 0.5 L water, electric kettle, tea, coffee sachets, sugar",
+    "Orthopaedic mattress and hypoallergenic pillows",
+    "Desk, chair and floor lamp",
+    "Universal docking station with clock, alarm, radio and smartphone charging",
+    "Hair dryer, towel set (3 per guest) and disposable slippers"
+  ],
+  "commonNote": "Equipment may vary between categories. Additional amenities are listed in the description of each room.",
+  "addNote": "Freshly brewed coffee is available for guests: americano, cappuccino and latte can be ordered at the reception daily from 07:00 to 24:00.",
+  "bottomNote": "Please check final rates, availability and early check-in conditions with the hotel reception.",
+  "contactsLinkText": "Hotel contacts ↗",
+  "rooms": [
+    {
+      "id": "single",
+      "number": "01",
+      "name": "Single Standard",
+      "description": "A compact, well-planned room for solo travellers and business trips.",
+      "fullDescription": "A cozy 12 m² single room with an ergonomic layout. It combines a sleeping area with an orthopaedic mattress, a proper workspace and a private bathroom with a shower. Hypoallergenic Belgian carpet and stripe-satin bed linen create a homely feel.",
+      "area": "12",
+      "capacity": "1 guest",
+      "bedType": "Single bed 900×2000",
+      "features": [
+        "Single bed with orthopaedic mattress",
+        "Desk and reading wall lamp",
+        "Welcome kit with tea and coffee"
+      ],
+      "amenities": [
+        "Hallway: coat hanger, full-length mirror, wardrobe, shoe shelf",
+        "Bed: single bed 900×2000 mm with orthopaedic mattress",
+        "Work area: desk, chair, floor lamp, wall lamp and LED reading light",
+        "Connectivity: free Wi-Fi, high-speed wired internet",
+        "Media: LED TV Full HD 19″ (T2), universal docking station",
+        "Climate & safety: air conditioning (cooling/heating), in-room safe",
+        "Welcome kit: 0.5 L water, electric kettle, tea set, tea bags, coffee sachets, sugar, minibar",
+        "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
+        "Textiles & toiletries: towel set (3 per guest), bath mat, liquid soap and shampoo-gel dispensers, disposable slippers"
+      ],
+      "price": 1249,
+      "priceExtended": null,
+      "image": "/images/rooms/single-1.webp",
+      "imageAlt": "Single Standard room at Newport Hotel",
+      "gallery": [
+        "/images/rooms/single-1.webp",
+        "/images/rooms/single-2.webp",
+        "/images/rooms/single-3.webp",
+        "/images/rooms/single-4.webp"
+      ],
+      "visible": true
+    },
+    {
+      "id": "double-small",
+      "number": "02",
+      "name": "Small Double Room",
+      "description": "A cozy double room with one bed for a couple or a guest who likes extra space.",
+      "fullDescription": "A 14 m² room with a double bed and everything you need for a short trip for two. The well-thought-out layout leaves room for your belongings, while the workspace and fast internet are perfect for business.",
+      "area": "14",
+      "capacity": "up to 2 guests",
+      "bedType": "Double bed",
+      "features": [
+        "Double bed with orthopaedic mattress",
+        "Two LED reading lights",
+        "Desk and chair"
+      ],
+      "amenities": [
+        "Hallway: coat hanger, full-length mirror, wardrobe, shoe shelf",
+        "Bed: double bed with orthopaedic mattress",
+        "Work area: desk, chair, floor lamp, two LED reading lights",
+        "Connectivity: free Wi-Fi, high-speed wired internet",
+        "Media: LED TV Full HD 19″ (T2), universal docking station",
+        "Climate & safety: air conditioning (cooling/heating), in-room safe",
+        "Welcome kit: 0.5 L water, electric kettle, tea set, tea bags, coffee sachets, sugar, minibar",
+        "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
+        "Textiles & toiletries: towel set (3 per guest), bath mat, liquid soap and shampoo-gel dispensers, disposable slippers"
+      ],
+      "price": 1299,
+      "priceExtended": null,
+      "image": "/images/rooms/double-small-1.webp",
+      "imageAlt": "Small Double Room at Newport Hotel",
+      "gallery": [
+        "/images/rooms/double-small-1.webp",
+        "/images/rooms/double-small-2.webp",
+        "/images/rooms/double-small-3.webp",
+        "/images/rooms/double-small-4.webp"
+      ],
+      "visible": true
+    },
+    {
+      "id": "double",
+      "number": "03",
+      "name": "Standard Double Room",
+      "description": "A spacious double room with a wide bed, an armchair and a work area.",
+      "fullDescription": "A 22 m² room with a 1400×2000 mm double bed, an armchair and a full workspace. Scandinavian interior, hypoallergenic flooring and premium textiles make your stay calm and comfortable.",
+      "area": "22",
+      "capacity": "up to 2 guests",
+      "bedType": "Double bed 1400×2000",
+      "features": [
+        "Double bed 1400×2000",
+        "Armchair",
+        "Desk and floor lamp"
+      ],
+      "amenities": [
+        "Hallway: coat hanger, full-length mirror, wardrobe, shoe shelf",
+        "Bed: double bed 1400×2000 mm with orthopaedic mattress",
+        "Lounge area: armchair, floor lamp, two LED reading lights",
+        "Work area: desk and chair",
+        "Connectivity: free Wi-Fi, high-speed wired internet",
+        "Media: LED TV Full HD 19″ (T2), universal docking station",
+        "Climate & safety: air conditioning (cooling/heating), in-room safe",
+        "Welcome kit: 0.5 L water, electric kettle, tea set, tea bags, coffee sachets, sugar, minibar",
+        "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
+        "Textiles & toiletries: towel set (3 per guest), bath mat, liquid soap and shampoo-gel dispensers, disposable slippers"
+      ],
+      "price": 1349,
+      "priceExtended": null,
+      "image": "/images/rooms/double-1.webp",
+      "imageAlt": "Standard Double Room at Newport Hotel",
+      "gallery": [
+        "/images/rooms/double-1.webp",
+        "/images/rooms/double-2.webp",
+        "/images/rooms/double-3.webp",
+        "/images/rooms/double-4.webp"
+      ],
+      "visible": true
+    },
+    {
+      "id": "double-plus",
+      "number": "04",
+      "name": "Superior Double Room",
+      "description": "An upgraded double room with an extended lounge area for guests who value more space.",
+      "fullDescription": "A double room of enhanced comfort with a wide double bed, a lounge area and a workspace. Suitable both for business trips and for a getaway for two in the centre of Dnipro.",
+      "area": "",
+      "capacity": "up to 2 guests",
+      "bedType": "Double bed",
+      "features": [
+        "Double bed with orthopaedic mattress",
+        "Lounge area with armchair",
+        "Desk and floor lamp"
+      ],
+      "amenities": [
+        "Hallway: coat hanger, full-length mirror, wardrobe, shoe shelf",
+        "Bed: double bed with orthopaedic mattress",
+        "Lounge area: armchair, floor lamp, two LED reading lights",
+        "Work area: desk and chair",
+        "Connectivity: free Wi-Fi, high-speed wired internet",
+        "Media: LED TV Full HD (T2), universal docking station",
+        "Climate & safety: air conditioning (cooling/heating), in-room safe",
+        "Welcome kit: 0.5 L water, electric kettle, tea set, tea bags, coffee sachets, sugar, minibar",
+        "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
+        "Textiles & toiletries: towel set (3 per guest), bath mat, liquid soap and shampoo-gel dispensers, disposable slippers"
+      ],
+      "price": 1399,
+      "priceExtended": null,
+      "image": "/images/rooms/double-plus-1.webp",
+      "imageAlt": "Superior Double Room at Newport Hotel",
+      "gallery": [
+        "/images/rooms/double-plus-1.webp",
+        "/images/rooms/double-plus-2.webp",
+        "/images/rooms/double-plus-3.webp",
+        "/images/rooms/double-plus-4.webp"
+      ],
+      "visible": true
+    },
+    {
+      "id": "apartments",
+      "number": "05",
+      "name": "Standard Apartments",
+      "description": "Spacious 30 m² apartments with a bar counter for a longer stay for two.",
+      "fullDescription": "30 m² apartments with a wide 1600×2000 mm bed, a bar counter with two stools, an armchair and a work area. The space easily combines rest, work and informal meetings, which makes it especially convenient for longer trips.",
+      "area": "30",
+      "capacity": "up to 2 guests",
+      "bedType": "Double bed 1600×2000",
+      "features": [
+        "Double bed 1600×2000",
+        "Bar counter with two bar stools",
+        "Full HD TV 24″"
+      ],
+      "amenities": [
+        "Hallway: coat hanger, full-length mirror, wardrobe, shoe shelf, luggage stand",
+        "Bed: double bed 1600×2000 mm with orthopaedic mattress",
+        "Lounge area: armchair, bar counter, two bar stools, two bedside coffee tables",
+        "Work area: desk, chair, floor lamp, two LED reading lights",
+        "Connectivity: free Wi-Fi, high-speed wired internet",
+        "Media: LED TV Full HD 24″ (T2), universal docking station",
+        "Climate & safety: air conditioning (cooling/heating), in-room safe",
+        "Welcome kit: 0.5 L water, electric kettle, tea set, tea bags, coffee sachets, sugar, minibar",
+        "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
+        "Textiles & toiletries: towel set (3 per guest), bath mat, liquid soap and shampoo-gel dispensers, disposable slippers"
+      ],
+      "price": 1449,
+      "priceExtended": null,
+      "image": "/images/rooms/apartments-1.webp",
+      "imageAlt": "Standard Apartments at Newport Hotel",
+      "gallery": [
+        "/images/rooms/apartments-1.webp",
+        "/images/rooms/apartments-2.webp",
+        "/images/rooms/apartments-3.webp",
+        "/images/rooms/apartments-4.webp"
+      ],
+      "visible": true
+    },
+    {
+      "id": "family",
+      "number": "06",
+      "name": "Standard Family Room",
+      "description": "A family room for 4 guests with a double bed and a bunk bed.",
+      "fullDescription": "A 25 m² room for a family or a small group of up to 4 people. A 1600×2000 mm double bed for adults and a bunk bed for children or friends, plus an armchair and a work area, let everyone settle in comfortably.",
+      "area": "25",
+      "capacity": "up to 4 guests",
+      "bedType": "Double 1600×2000 + bunk 800×2000",
+      "features": [
+        "Double bed and bunk bed",
+        "Armchair and work area",
+        "Full HD TV 24″"
+      ],
+      "amenities": [
+        "Hallway: coat hanger, full-length mirror, wardrobe, shoe shelf, luggage stand",
+        "Beds: double bed 1600×2000 mm and bunk bed 800×2000 mm with orthopaedic mattresses",
+        "Lounge area: armchair, floor lamp",
+        "Work area: desk and chair",
+        "Connectivity: free Wi-Fi, high-speed wired internet, telephone",
+        "Media: LED TV Full HD 24″ (T2), universal docking station",
+        "Climate & safety: air conditioning (cooling/heating), in-room safe",
+        "Welcome kit: 0.5 L water, electric kettle, tea set, tea bags, coffee sachets, sugar, minibar",
+        "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
+        "Textiles & toiletries: towel set (3 per guest), bath mat, liquid soap and shampoo-gel dispensers, disposable slippers"
+      ],
+      "price": 1449,
+      "priceExtended": 1499,
+      "image": "/images/rooms/family-1.webp",
+      "imageAlt": "Standard Family Room at Newport Hotel",
+      "gallery": [
+        "/images/rooms/family-1.webp",
+        "/images/rooms/family-2.webp",
+        "/images/rooms/family-3.webp",
+        "/images/rooms/family-4.webp"
+      ],
+      "visible": true
+    },
+    {
+      "id": "family-semi-lux",
+      "number": "07",
+      "name": "Family Junior Suite",
+      "description": "A spacious 30 m² family room with a sofa, a double bed and a bunk bed.",
+      "fullDescription": "A 30 m² junior suite for a family or a group of up to 4 people. Besides a 1600×2000 mm double bed and a bunk bed, the room has a sofa, an armchair and coffee tables, so every guest gets their own corner to relax.",
+      "area": "30",
+      "capacity": "up to 4 guests",
+      "bedType": "Double 1600×2000 + bunk 800×2000",
+      "features": [
+        "Double bed and bunk bed",
+        "Sofa and armchair",
+        "Full HD TV 24″"
+      ],
+      "amenities": [
+        "Hallway: coat hanger, full-length mirror, wardrobe, shoe shelf, luggage stand",
+        "Beds: double bed 1600×2000 mm and bunk bed 800×2000 mm with orthopaedic mattresses",
+        "Lounge area: sofa, armchair, two bedside coffee tables, floor lamp",
+        "Work area: desk, chair, two LED reading lights",
+        "Connectivity: free Wi-Fi, high-speed wired internet, telephone",
+        "Media: LED TV Full HD 24″ (T2), universal docking station",
+        "Climate & safety: air conditioning (cooling/heating), in-room safe",
+        "Welcome kit: 0.5 L water, electric kettle, tea set, tea bags, coffee sachets, sugar, minibar",
+        "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
+        "Textiles & toiletries: towel set (3 per guest), bath mat, liquid soap and shampoo-gel dispensers, disposable slippers"
+      ],
+      "price": 1499,
+      "priceExtended": 1549,
+      "image": "/images/rooms/family-semi-lux-1.webp",
+      "imageAlt": "Family Junior Suite at Newport Hotel",
+      "gallery": [
+        "/images/rooms/family-semi-lux-1.webp",
+        "/images/rooms/family-semi-lux-2.webp",
+        "/images/rooms/family-semi-lux-3.webp",
+        "/images/rooms/family-semi-lux-4.webp"
+      ],
+      "visible": true
+    },
+    {
+      "id": "lux",
+      "number": "08",
+      "name": "Family Suite",
+      "description": "A 30 m² suite with a double bed, a sofa bed and a bar counter.",
+      "fullDescription": "The most spacious category of the hotel for a family or a group of up to 4 people. A 1600×2000 mm double bed, a double sofa bed, a bar counter with two stools and an armchair create a complete space for living, working and relaxing.",
+      "area": "30",
+      "capacity": "up to 4 guests",
+      "bedType": "Double 1600×2000 + sofa bed",
+      "features": [
+        "Double bed and sofa bed",
+        "Bar counter with two stools",
+        "Full HD TV 24″"
+      ],
+      "amenities": [
+        "Hallway: coat hanger, full-length mirror, wardrobe, shoe shelf, luggage stand",
+        "Beds: double bed 1600×2000 mm with orthopaedic mattress and a double sofa bed",
+        "Lounge area: armchair, bar counter, two bar stools, two bedside coffee tables, floor lamp",
+        "Work area: desk, chair, two LED reading lights",
+        "Connectivity: free Wi-Fi, high-speed wired internet, telephone",
+        "Media: LED TV Full HD 24″ (T2), universal docking station",
+        "Climate & safety: air conditioning (cooling/heating), in-room safe",
+        "Welcome kit: 0.5 L water, electric kettle, tea set, tea bags, coffee sachets, sugar, minibar",
+        "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
+        "Textiles & toiletries: towel set (3 per guest), bath mat, liquid soap and shampoo-gel dispensers, disposable slippers"
+      ],
+      "price": 1549,
+      "priceExtended": 1599,
+      "image": "/images/rooms/lux-1.webp",
+      "imageAlt": "Family Suite at Newport Hotel",
+      "gallery": [
+        "/images/rooms/lux-1.webp",
+        "/images/rooms/lux-2.webp",
+        "/images/rooms/lux-3.webp",
+        "/images/rooms/lux-4.webp"
+      ],
+      "visible": true
+    }
+  ]
+}
