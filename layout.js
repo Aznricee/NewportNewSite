@@ -1,12 +1,11 @@
 const SITE_CONTACTS = {
     email: 'newport.dnk@gmail.com',
     phones: [
-        { display: '+38 056 375 55 75', tel: '+380563755575' },
         { display: '+38 095 467 69 59', tel: '+380954676959' },
         { display: '+38 098 467 69 59', tel: '+380984676959' }
     ],
-    telegram: 'https://t.me/TELEGRAM_USERNAME',
-    viber: 'viber://chat?number=%2BVIBER_PHONE',
+    telegram: 'https://t.me/newporthotel',
+    viber: 'viber://chat?number=%2B380984676959',
     mapQuery: 'https://www.google.com/maps?q=%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE,+%D0%B2%D1%83%D0%BB.+%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%86%D1%8C%D0%BA%D0%B0,+66%D0%B0&output=embed'
 };
 
