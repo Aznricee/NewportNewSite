@@ -1,6 +1,6 @@
 {
   "heading": "The Atmosphere of Newport Hotel",
-  "subheading": "Take a look at our rooms, lobby, reception and coffee point.",
+  "subheading": "Take a look at our rooms, their amenities, the lobby and the hotel interior.",
   "categories": [
     {
       "id": "rooms",
@@ -9,99 +9,298 @@
       "items": [
         {
           "title": "Single Standard",
-          "preview": "/images/rooms/single-1.webp",
+          "preview": "/images/rooms/single-1-sm.webp",
           "full": "/images/rooms/single-1.webp",
           "alt": "Single Standard"
         },
         {
           "title": "Single Standard",
-          "preview": "/images/rooms/single-2.webp",
+          "preview": "/images/rooms/single-2-sm.webp",
           "full": "/images/rooms/single-2.webp",
           "alt": "Single Standard"
         },
         {
+          "title": "Single Standard",
+          "preview": "/images/rooms/single-3-sm.webp",
+          "full": "/images/rooms/single-3.webp",
+          "alt": "Single Standard"
+        },
+        {
+          "title": "Single Standard",
+          "preview": "/images/rooms/single-4-sm.webp",
+          "full": "/images/rooms/single-4.webp",
+          "alt": "Single Standard"
+        },
+        {
           "title": "Small Double Room",
-          "preview": "/images/rooms/double-small-1.webp",
+          "preview": "/images/rooms/double-small-1-sm.webp",
           "full": "/images/rooms/double-small-1.webp",
           "alt": "Small Double Room"
         },
         {
           "title": "Small Double Room",
-          "preview": "/images/rooms/double-small-2.webp",
+          "preview": "/images/rooms/double-small-2-sm.webp",
           "full": "/images/rooms/double-small-2.webp",
           "alt": "Small Double Room"
         },
         {
+          "title": "Small Double Room",
+          "preview": "/images/rooms/double-small-3-sm.webp",
+          "full": "/images/rooms/double-small-3.webp",
+          "alt": "Small Double Room"
+        },
+        {
+          "title": "Small Double Room",
+          "preview": "/images/rooms/double-small-4-sm.webp",
+          "full": "/images/rooms/double-small-4.webp",
+          "alt": "Small Double Room"
+        },
+        {
+          "title": "Small Double Room",
+          "preview": "/images/rooms/double-small-5-sm.webp",
+          "full": "/images/rooms/double-small-5.webp",
+          "alt": "Small Double Room"
+        },
+        {
+          "title": "Small Double Room",
+          "preview": "/images/rooms/double-small-6-sm.webp",
+          "full": "/images/rooms/double-small-6.webp",
+          "alt": "Small Double Room"
+        },
+        {
           "title": "Standard Double Room",
-          "preview": "/images/rooms/double-1.webp",
+          "preview": "/images/rooms/double-1-sm.webp",
           "full": "/images/rooms/double-1.webp",
           "alt": "Standard Double Room"
         },
         {
           "title": "Standard Double Room",
-          "preview": "/images/rooms/double-2.webp",
+          "preview": "/images/rooms/double-2-sm.webp",
           "full": "/images/rooms/double-2.webp",
           "alt": "Standard Double Room"
         },
         {
-          "title": "Superior Double Room",
-          "preview": "/images/rooms/double-plus-1.webp",
-          "full": "/images/rooms/double-plus-1.webp",
-          "alt": "Superior Double Room"
+          "title": "Standard Double Room",
+          "preview": "/images/rooms/double-3-sm.webp",
+          "full": "/images/rooms/double-3.webp",
+          "alt": "Standard Double Room"
         },
         {
-          "title": "Superior Double Room",
-          "preview": "/images/rooms/double-plus-2.webp",
-          "full": "/images/rooms/double-plus-2.webp",
-          "alt": "Superior Double Room"
+          "title": "Standard Double Room",
+          "preview": "/images/rooms/double-4-sm.webp",
+          "full": "/images/rooms/double-4.webp",
+          "alt": "Standard Double Room"
+        },
+        {
+          "title": "Standard Double Room",
+          "preview": "/images/rooms/double-5-sm.webp",
+          "full": "/images/rooms/double-5.webp",
+          "alt": "Standard Double Room"
+        },
+        {
+          "title": "Standard Double Room",
+          "preview": "/images/rooms/double-6-sm.webp",
+          "full": "/images/rooms/double-6.webp",
+          "alt": "Standard Double Room"
+        },
+        {
+          "title": "Standard Double Room",
+          "preview": "/images/rooms/double-7-sm.webp",
+          "full": "/images/rooms/double-7.webp",
+          "alt": "Standard Double Room"
+        },
+        {
+          "title": "Standard Double Room",
+          "preview": "/images/rooms/double-8-sm.webp",
+          "full": "/images/rooms/double-8.webp",
+          "alt": "Standard Double Room"
         },
         {
           "title": "Standard Apartments",
-          "preview": "/images/rooms/apartments-1.webp",
+          "preview": "/images/rooms/apartments-1-sm.webp",
           "full": "/images/rooms/apartments-1.webp",
           "alt": "Standard Apartments"
         },
         {
           "title": "Standard Apartments",
-          "preview": "/images/rooms/apartments-2.webp",
+          "preview": "/images/rooms/apartments-2-sm.webp",
           "full": "/images/rooms/apartments-2.webp",
           "alt": "Standard Apartments"
         },
         {
+          "title": "Standard Apartments",
+          "preview": "/images/rooms/apartments-3-sm.webp",
+          "full": "/images/rooms/apartments-3.webp",
+          "alt": "Standard Apartments"
+        },
+        {
+          "title": "Standard Apartments",
+          "preview": "/images/rooms/apartments-4-sm.webp",
+          "full": "/images/rooms/apartments-4.webp",
+          "alt": "Standard Apartments"
+        },
+        {
+          "title": "Standard Apartments",
+          "preview": "/images/rooms/apartments-5-sm.webp",
+          "full": "/images/rooms/apartments-5.webp",
+          "alt": "Standard Apartments"
+        },
+        {
+          "title": "Standard Apartments",
+          "preview": "/images/rooms/apartments-6-sm.webp",
+          "full": "/images/rooms/apartments-6.webp",
+          "alt": "Standard Apartments"
+        },
+        {
+          "title": "Standard Apartments",
+          "preview": "/images/rooms/apartments-7-sm.webp",
+          "full": "/images/rooms/apartments-7.webp",
+          "alt": "Standard Apartments"
+        },
+        {
+          "title": "Standard Apartments",
+          "preview": "/images/rooms/apartments-8-sm.webp",
+          "full": "/images/rooms/apartments-8.webp",
+          "alt": "Standard Apartments"
+        },
+        {
           "title": "Standard Family Room",
-          "preview": "/images/rooms/family-1.webp",
+          "preview": "/images/rooms/family-1-sm.webp",
           "full": "/images/rooms/family-1.webp",
           "alt": "Standard Family Room"
         },
         {
           "title": "Standard Family Room",
-          "preview": "/images/rooms/family-2.webp",
+          "preview": "/images/rooms/family-2-sm.webp",
           "full": "/images/rooms/family-2.webp",
           "alt": "Standard Family Room"
         },
         {
+          "title": "Standard Family Room",
+          "preview": "/images/rooms/family-3-sm.webp",
+          "full": "/images/rooms/family-3.webp",
+          "alt": "Standard Family Room"
+        },
+        {
+          "title": "Standard Family Room",
+          "preview": "/images/rooms/family-4-sm.webp",
+          "full": "/images/rooms/family-4.webp",
+          "alt": "Standard Family Room"
+        },
+        {
+          "title": "Standard Family Room",
+          "preview": "/images/rooms/family-5-sm.webp",
+          "full": "/images/rooms/family-5.webp",
+          "alt": "Standard Family Room"
+        },
+        {
+          "title": "Standard Family Room",
+          "preview": "/images/rooms/family-6-sm.webp",
+          "full": "/images/rooms/family-6.webp",
+          "alt": "Standard Family Room"
+        },
+        {
           "title": "Family Junior Suite",
-          "preview": "/images/rooms/family-semi-lux-1.webp",
+          "preview": "/images/rooms/family-semi-lux-1-sm.webp",
           "full": "/images/rooms/family-semi-lux-1.webp",
           "alt": "Family Junior Suite"
         },
         {
           "title": "Family Junior Suite",
-          "preview": "/images/rooms/family-semi-lux-2.webp",
+          "preview": "/images/rooms/family-semi-lux-2-sm.webp",
           "full": "/images/rooms/family-semi-lux-2.webp",
           "alt": "Family Junior Suite"
         },
         {
+          "title": "Family Junior Suite",
+          "preview": "/images/rooms/family-semi-lux-3-sm.webp",
+          "full": "/images/rooms/family-semi-lux-3.webp",
+          "alt": "Family Junior Suite"
+        },
+        {
+          "title": "Family Junior Suite",
+          "preview": "/images/rooms/family-semi-lux-4-sm.webp",
+          "full": "/images/rooms/family-semi-lux-4.webp",
+          "alt": "Family Junior Suite"
+        },
+        {
+          "title": "Family Junior Suite",
+          "preview": "/images/rooms/family-semi-lux-5-sm.webp",
+          "full": "/images/rooms/family-semi-lux-5.webp",
+          "alt": "Family Junior Suite"
+        },
+        {
+          "title": "Family Junior Suite",
+          "preview": "/images/rooms/family-semi-lux-6-sm.webp",
+          "full": "/images/rooms/family-semi-lux-6.webp",
+          "alt": "Family Junior Suite"
+        },
+        {
           "title": "Family Suite",
-          "preview": "/images/rooms/lux-1.webp",
+          "preview": "/images/rooms/lux-1-sm.webp",
           "full": "/images/rooms/lux-1.webp",
           "alt": "Family Suite"
         },
         {
           "title": "Family Suite",
-          "preview": "/images/rooms/lux-2.webp",
+          "preview": "/images/rooms/lux-2-sm.webp",
           "full": "/images/rooms/lux-2.webp",
           "alt": "Family Suite"
+        },
+        {
+          "title": "Family Suite",
+          "preview": "/images/rooms/lux-3-sm.webp",
+          "full": "/images/rooms/lux-3.webp",
+          "alt": "Family Suite"
+        }
+      ]
+    },
+    {
+      "id": "amenities",
+      "title": "Room amenities",
+      "initialVisible": 3,
+      "items": [
+        {
+          "title": "Bathroom with shower cabin",
+          "preview": "/images/rooms/common/bathroom-1-sm.webp",
+          "full": "/images/rooms/common/bathroom-1.webp",
+          "alt": "Bathroom with shower cabin"
+        },
+        {
+          "title": "Bathroom",
+          "preview": "/images/rooms/common/bathroom-2-sm.webp",
+          "full": "/images/rooms/common/bathroom-2.webp",
+          "alt": "Bathroom"
+        },
+        {
+          "title": "Key card power switch",
+          "preview": "/images/rooms/common/key-card-switch-sm.webp",
+          "full": "/images/rooms/common/key-card-switch.webp",
+          "alt": "Key card power switch"
+        },
+        {
+          "title": "Electronic door lock",
+          "preview": "/images/rooms/common/door-lock-sm.webp",
+          "full": "/images/rooms/common/door-lock.webp",
+          "alt": "Electronic door lock"
+        },
+        {
+          "title": "In-room safe",
+          "preview": "/images/rooms/common/safe-sm.webp",
+          "full": "/images/rooms/common/safe.webp",
+          "alt": "In-room safe"
+        },
+        {
+          "title": "Air conditioner remote",
+          "preview": "/images/rooms/common/ac-remote-sm.webp",
+          "full": "/images/rooms/common/ac-remote.webp",
+          "alt": "Air conditioner remote"
+        },
+        {
+          "title": "Welcome tea & coffee set",
+          "preview": "/images/rooms/common/tea-set-sm.webp",
+          "full": "/images/rooms/common/tea-set.webp",
+          "alt": "Welcome tea & coffee set"
         }
       ]
     },
@@ -112,82 +311,81 @@
       "items": [
         {
           "title": "Newport Hotel facade",
-          "preview": "/images/hotel/facade.webp",
+          "preview": "/images/hotel/facade-sm.webp",
           "full": "/images/hotel/facade.webp",
           "alt": "Newport Hotel facade"
         },
         {
-          "title": "Hotel entrance",
-          "preview": "/images/hotel/entrance.webp",
-          "full": "/images/hotel/entrance.webp",
-          "alt": "Hotel entrance"
-        },
-        {
-          "title": "Reception desk",
-          "preview": "/images/hotel/reception.webp",
-          "full": "/images/hotel/reception.webp",
-          "alt": "Reception desk"
-        },
-        {
-          "title": "Lobby and waiting area",
-          "preview": "/images/hotel/lobby.webp",
+          "title": "Lounge area with fireplace",
+          "preview": "/images/hotel/lobby-sm.webp",
           "full": "/images/hotel/lobby.webp",
-          "alt": "Lobby and waiting area"
+          "alt": "Lounge area with fireplace"
         },
         {
           "title": "Hotel corridor",
-          "preview": "/images/hotel/corridor-1.webp",
+          "preview": "/images/hotel/corridor-1-sm.webp",
           "full": "/images/hotel/corridor-1.webp",
           "alt": "Hotel corridor"
         },
         {
           "title": "Hotel corridor",
-          "preview": "/images/hotel/corridor-2.webp",
+          "preview": "/images/hotel/corridor-2-sm.webp",
           "full": "/images/hotel/corridor-2.webp",
           "alt": "Hotel corridor"
         },
         {
+          "title": "Hotel corridor",
+          "preview": "/images/hotel/corridor-3-sm.webp",
+          "full": "/images/hotel/corridor-3.webp",
+          "alt": "Hotel corridor"
+        },
+        {
+          "title": "Hotel corridor",
+          "preview": "/images/hotel/corridor-4.webp",
+          "full": "/images/hotel/corridor-4.webp",
+          "alt": "Hotel corridor"
+        },
+        {
+          "title": "Hotel staircase",
+          "preview": "/images/hotel/stairs-1-sm.webp",
+          "full": "/images/hotel/stairs-1.webp",
+          "alt": "Hotel staircase"
+        },
+        {
+          "title": "Hotel staircase",
+          "preview": "/images/hotel/stairs-2-sm.webp",
+          "full": "/images/hotel/stairs-2.webp",
+          "alt": "Hotel staircase"
+        },
+        {
+          "title": "Hotel staircase",
+          "preview": "/images/hotel/stairs-3-sm.webp",
+          "full": "/images/hotel/stairs-3.webp",
+          "alt": "Hotel staircase"
+        },
+        {
           "title": "Scandinavian interior",
-          "preview": "/images/hotel/interior-1.webp",
+          "preview": "/images/hotel/interior-1-sm.webp",
           "full": "/images/hotel/interior-1.webp",
           "alt": "Scandinavian interior"
         },
         {
-          "title": "Interior details",
-          "preview": "/images/hotel/interior-2.webp",
+          "title": "Scandinavian interior",
+          "preview": "/images/hotel/interior-2-sm.webp",
           "full": "/images/hotel/interior-2.webp",
-          "alt": "Interior details"
-        }
-      ]
-    },
-    {
-      "id": "coffee",
-      "title": "Coffee",
-      "initialVisible": 3,
-      "items": [
-        {
-          "title": "Coffee point at the reception",
-          "preview": "/images/hotel/coffee-point.webp",
-          "full": "/images/hotel/coffee-point.webp",
-          "alt": "Coffee point at the reception"
+          "alt": "Scandinavian interior"
         },
         {
-          "title": "Americano",
-          "preview": "/images/hotel/coffee-americano.webp",
-          "full": "/images/hotel/coffee-americano.webp",
-          "alt": "Americano"
+          "title": "Room interior",
+          "preview": "/images/hotel/interior-3.webp",
+          "full": "/images/hotel/interior-3.webp",
+          "alt": "Room interior"
         },
         {
-          "title": "Cappuccino",
-          "preview": "/images/hotel/coffee-cappuccino.webp",
-          "full": "/images/hotel/coffee-cappuccino.webp",
-          "alt": "Cappuccino"
-        },
-        {
-          "title": "Latte",
-          "preview": "/images/hotel/coffee-latte.webp",
-          "full": "/images/hotel/coffee-latte.webp",
-          "alt": "Latte"
+          "title": "Room interior",
+          "preview": "/images/hotel/interior-4.webp",
+          "full": "/images/hotel/interior-4.webp",
+          "alt": "Room interior"
         }
       ]
     }

@@ -54,7 +54,14 @@
         "/images/rooms/single-1.webp",
         "/images/rooms/single-2.webp",
         "/images/rooms/single-3.webp",
-        "/images/rooms/single-4.webp"
+        "/images/rooms/single-4.webp",
+        "/images/rooms/common/bathroom-1.webp",
+        "/images/rooms/common/bathroom-2.webp",
+        "/images/rooms/common/key-card-switch.webp",
+        "/images/rooms/common/door-lock.webp",
+        "/images/rooms/common/safe.webp",
+        "/images/rooms/common/ac-remote.webp",
+        "/images/rooms/common/tea-set.webp"
       ],
       "visible": true
     },
@@ -91,7 +98,16 @@
         "/images/rooms/double-small-1.webp",
         "/images/rooms/double-small-2.webp",
         "/images/rooms/double-small-3.webp",
-        "/images/rooms/double-small-4.webp"
+        "/images/rooms/double-small-4.webp",
+        "/images/rooms/double-small-5.webp",
+        "/images/rooms/double-small-6.webp",
+        "/images/rooms/common/bathroom-1.webp",
+        "/images/rooms/common/bathroom-2.webp",
+        "/images/rooms/common/key-card-switch.webp",
+        "/images/rooms/common/door-lock.webp",
+        "/images/rooms/common/safe.webp",
+        "/images/rooms/common/ac-remote.webp",
+        "/images/rooms/common/tea-set.webp"
       ],
       "visible": true
     },
@@ -129,7 +145,18 @@
         "/images/rooms/double-1.webp",
         "/images/rooms/double-2.webp",
         "/images/rooms/double-3.webp",
-        "/images/rooms/double-4.webp"
+        "/images/rooms/double-4.webp",
+        "/images/rooms/double-5.webp",
+        "/images/rooms/double-6.webp",
+        "/images/rooms/double-7.webp",
+        "/images/rooms/double-8.webp",
+        "/images/rooms/common/bathroom-1.webp",
+        "/images/rooms/common/bathroom-2.webp",
+        "/images/rooms/common/key-card-switch.webp",
+        "/images/rooms/common/door-lock.webp",
+        "/images/rooms/common/safe.webp",
+        "/images/rooms/common/ac-remote.webp",
+        "/images/rooms/common/tea-set.webp"
       ],
       "visible": true
     },
@@ -205,7 +232,18 @@
         "/images/rooms/apartments-1.webp",
         "/images/rooms/apartments-2.webp",
         "/images/rooms/apartments-3.webp",
-        "/images/rooms/apartments-4.webp"
+        "/images/rooms/apartments-4.webp",
+        "/images/rooms/apartments-5.webp",
+        "/images/rooms/apartments-6.webp",
+        "/images/rooms/apartments-7.webp",
+        "/images/rooms/apartments-8.webp",
+        "/images/rooms/common/bathroom-1.webp",
+        "/images/rooms/common/bathroom-2.webp",
+        "/images/rooms/common/key-card-switch.webp",
+        "/images/rooms/common/door-lock.webp",
+        "/images/rooms/common/safe.webp",
+        "/images/rooms/common/ac-remote.webp",
+        "/images/rooms/common/tea-set.webp"
       ],
       "visible": true
     },
@@ -243,7 +281,16 @@
         "/images/rooms/family-1.webp",
         "/images/rooms/family-2.webp",
         "/images/rooms/family-3.webp",
-        "/images/rooms/family-4.webp"
+        "/images/rooms/family-4.webp",
+        "/images/rooms/family-5.webp",
+        "/images/rooms/family-6.webp",
+        "/images/rooms/common/bathroom-1.webp",
+        "/images/rooms/common/bathroom-2.webp",
+        "/images/rooms/common/key-card-switch.webp",
+        "/images/rooms/common/door-lock.webp",
+        "/images/rooms/common/safe.webp",
+        "/images/rooms/common/ac-remote.webp",
+        "/images/rooms/common/tea-set.webp"
       ],
       "visible": true
     },
@@ -281,7 +328,16 @@
         "/images/rooms/family-semi-lux-1.webp",
         "/images/rooms/family-semi-lux-2.webp",
         "/images/rooms/family-semi-lux-3.webp",
-        "/images/rooms/family-semi-lux-4.webp"
+        "/images/rooms/family-semi-lux-4.webp",
+        "/images/rooms/family-semi-lux-5.webp",
+        "/images/rooms/family-semi-lux-6.webp",
+        "/images/rooms/common/bathroom-1.webp",
+        "/images/rooms/common/bathroom-2.webp",
+        "/images/rooms/common/key-card-switch.webp",
+        "/images/rooms/common/door-lock.webp",
+        "/images/rooms/common/safe.webp",
+        "/images/rooms/common/ac-remote.webp",
+        "/images/rooms/common/tea-set.webp"
       ],
       "visible": true
     },
@@ -319,7 +375,13 @@
         "/images/rooms/lux-1.webp",
         "/images/rooms/lux-2.webp",
         "/images/rooms/lux-3.webp",
-        "/images/rooms/lux-4.webp"
+        "/images/rooms/common/bathroom-1.webp",
+        "/images/rooms/common/bathroom-2.webp",
+        "/images/rooms/common/key-card-switch.webp",
+        "/images/rooms/common/door-lock.webp",
+        "/images/rooms/common/safe.webp",
+        "/images/rooms/common/ac-remote.webp",
+        "/images/rooms/common/tea-set.webp"
       ],
       "visible": true
     }

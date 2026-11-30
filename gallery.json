@@ -1,6 +1,6 @@
 {
   "heading": "Атмосфера готелю Newport",
-  "subheading": "Ознайомтеся з номерами, холом, рецепцією та кавовою зоною готелю.",
+  "subheading": "Ознайомтеся з номерами, їх обладнанням, холом та інтер'єром готелю.",
   "categories": [
     {
       "id": "rooms",
@@ -9,99 +9,298 @@
       "items": [
         {
           "title": "Стандарт одномісний",
-          "preview": "/images/rooms/single-1.webp",
+          "preview": "/images/rooms/single-1-sm.webp",
           "full": "/images/rooms/single-1.webp",
           "alt": "Стандарт одномісний"
         },
         {
           "title": "Стандарт одномісний",
-          "preview": "/images/rooms/single-2.webp",
+          "preview": "/images/rooms/single-2-sm.webp",
           "full": "/images/rooms/single-2.webp",
           "alt": "Стандарт одномісний"
         },
         {
-          "title": "Невеликий двомісний номер",
-          "preview": "/images/rooms/double-small-1.webp",
+          "title": "Стандарт одномісний",
+          "preview": "/images/rooms/single-3-sm.webp",
+          "full": "/images/rooms/single-3.webp",
+          "alt": "Стандарт одномісний"
+        },
+        {
+          "title": "Стандарт одномісний",
+          "preview": "/images/rooms/single-4-sm.webp",
+          "full": "/images/rooms/single-4.webp",
+          "alt": "Стандарт одномісний"
+        },
+        {
+          "title": "Невеликий двомісний з одним ліжком",
+          "preview": "/images/rooms/double-small-1-sm.webp",
           "full": "/images/rooms/double-small-1.webp",
-          "alt": "Невеликий двомісний номер"
+          "alt": "Невеликий двомісний з одним ліжком"
         },
         {
-          "title": "Невеликий двомісний номер",
-          "preview": "/images/rooms/double-small-2.webp",
+          "title": "Невеликий двомісний з одним ліжком",
+          "preview": "/images/rooms/double-small-2-sm.webp",
           "full": "/images/rooms/double-small-2.webp",
-          "alt": "Невеликий двомісний номер"
+          "alt": "Невеликий двомісний з одним ліжком"
         },
         {
-          "title": "Стандартний двомісний номер",
-          "preview": "/images/rooms/double-1.webp",
+          "title": "Невеликий двомісний з одним ліжком",
+          "preview": "/images/rooms/double-small-3-sm.webp",
+          "full": "/images/rooms/double-small-3.webp",
+          "alt": "Невеликий двомісний з одним ліжком"
+        },
+        {
+          "title": "Невеликий двомісний з одним ліжком",
+          "preview": "/images/rooms/double-small-4-sm.webp",
+          "full": "/images/rooms/double-small-4.webp",
+          "alt": "Невеликий двомісний з одним ліжком"
+        },
+        {
+          "title": "Невеликий двомісний з одним ліжком",
+          "preview": "/images/rooms/double-small-5-sm.webp",
+          "full": "/images/rooms/double-small-5.webp",
+          "alt": "Невеликий двомісний з одним ліжком"
+        },
+        {
+          "title": "Невеликий двомісний з одним ліжком",
+          "preview": "/images/rooms/double-small-6-sm.webp",
+          "full": "/images/rooms/double-small-6.webp",
+          "alt": "Невеликий двомісний з одним ліжком"
+        },
+        {
+          "title": "Стандартний двомісний з одним ліжком",
+          "preview": "/images/rooms/double-1-sm.webp",
           "full": "/images/rooms/double-1.webp",
-          "alt": "Стандартний двомісний номер"
+          "alt": "Стандартний двомісний з одним ліжком"
         },
         {
-          "title": "Стандартний двомісний номер",
-          "preview": "/images/rooms/double-2.webp",
+          "title": "Стандартний двомісний з одним ліжком",
+          "preview": "/images/rooms/double-2-sm.webp",
           "full": "/images/rooms/double-2.webp",
-          "alt": "Стандартний двомісний номер"
+          "alt": "Стандартний двомісний з одним ліжком"
         },
         {
-          "title": "Двомісний покращений номер",
-          "preview": "/images/rooms/double-plus-1.webp",
-          "full": "/images/rooms/double-plus-1.webp",
-          "alt": "Двомісний покращений номер"
+          "title": "Стандартний двомісний з одним ліжком",
+          "preview": "/images/rooms/double-3-sm.webp",
+          "full": "/images/rooms/double-3.webp",
+          "alt": "Стандартний двомісний з одним ліжком"
         },
         {
-          "title": "Двомісний покращений номер",
-          "preview": "/images/rooms/double-plus-2.webp",
-          "full": "/images/rooms/double-plus-2.webp",
-          "alt": "Двомісний покращений номер"
+          "title": "Стандартний двомісний з одним ліжком",
+          "preview": "/images/rooms/double-4-sm.webp",
+          "full": "/images/rooms/double-4.webp",
+          "alt": "Стандартний двомісний з одним ліжком"
+        },
+        {
+          "title": "Стандартний двомісний з одним ліжком",
+          "preview": "/images/rooms/double-5-sm.webp",
+          "full": "/images/rooms/double-5.webp",
+          "alt": "Стандартний двомісний з одним ліжком"
+        },
+        {
+          "title": "Стандартний двомісний з одним ліжком",
+          "preview": "/images/rooms/double-6-sm.webp",
+          "full": "/images/rooms/double-6.webp",
+          "alt": "Стандартний двомісний з одним ліжком"
+        },
+        {
+          "title": "Стандартний двомісний з одним ліжком",
+          "preview": "/images/rooms/double-7-sm.webp",
+          "full": "/images/rooms/double-7.webp",
+          "alt": "Стандартний двомісний з одним ліжком"
+        },
+        {
+          "title": "Стандартний двомісний з одним ліжком",
+          "preview": "/images/rooms/double-8-sm.webp",
+          "full": "/images/rooms/double-8.webp",
+          "alt": "Стандартний двомісний з одним ліжком"
         },
         {
           "title": "Стандартні апартаменти",
-          "preview": "/images/rooms/apartments-1.webp",
+          "preview": "/images/rooms/apartments-1-sm.webp",
           "full": "/images/rooms/apartments-1.webp",
           "alt": "Стандартні апартаменти"
         },
         {
           "title": "Стандартні апартаменти",
-          "preview": "/images/rooms/apartments-2.webp",
+          "preview": "/images/rooms/apartments-2-sm.webp",
           "full": "/images/rooms/apartments-2.webp",
           "alt": "Стандартні апартаменти"
         },
         {
-          "title": "Стандартний сімейний номер",
-          "preview": "/images/rooms/family-1.webp",
-          "full": "/images/rooms/family-1.webp",
-          "alt": "Стандартний сімейний номер"
+          "title": "Стандартні апартаменти",
+          "preview": "/images/rooms/apartments-3-sm.webp",
+          "full": "/images/rooms/apartments-3.webp",
+          "alt": "Стандартні апартаменти"
         },
         {
-          "title": "Стандартний сімейний номер",
-          "preview": "/images/rooms/family-2.webp",
+          "title": "Стандартні апартаменти",
+          "preview": "/images/rooms/apartments-4-sm.webp",
+          "full": "/images/rooms/apartments-4.webp",
+          "alt": "Стандартні апартаменти"
+        },
+        {
+          "title": "Стандартні апартаменти",
+          "preview": "/images/rooms/apartments-5-sm.webp",
+          "full": "/images/rooms/apartments-5.webp",
+          "alt": "Стандартні апартаменти"
+        },
+        {
+          "title": "Стандартні апартаменти",
+          "preview": "/images/rooms/apartments-6-sm.webp",
+          "full": "/images/rooms/apartments-6.webp",
+          "alt": "Стандартні апартаменти"
+        },
+        {
+          "title": "Стандартні апартаменти",
+          "preview": "/images/rooms/apartments-7-sm.webp",
+          "full": "/images/rooms/apartments-7.webp",
+          "alt": "Стандартні апартаменти"
+        },
+        {
+          "title": "Стандартні апартаменти",
+          "preview": "/images/rooms/apartments-8-sm.webp",
+          "full": "/images/rooms/apartments-8.webp",
+          "alt": "Стандартні апартаменти"
+        },
+        {
+          "title": "Стандартний сімейний",
+          "preview": "/images/rooms/family-1-sm.webp",
+          "full": "/images/rooms/family-1.webp",
+          "alt": "Стандартний сімейний"
+        },
+        {
+          "title": "Стандартний сімейний",
+          "preview": "/images/rooms/family-2-sm.webp",
           "full": "/images/rooms/family-2.webp",
-          "alt": "Стандартний сімейний номер"
+          "alt": "Стандартний сімейний"
+        },
+        {
+          "title": "Стандартний сімейний",
+          "preview": "/images/rooms/family-3-sm.webp",
+          "full": "/images/rooms/family-3.webp",
+          "alt": "Стандартний сімейний"
+        },
+        {
+          "title": "Стандартний сімейний",
+          "preview": "/images/rooms/family-4-sm.webp",
+          "full": "/images/rooms/family-4.webp",
+          "alt": "Стандартний сімейний"
+        },
+        {
+          "title": "Стандартний сімейний",
+          "preview": "/images/rooms/family-5-sm.webp",
+          "full": "/images/rooms/family-5.webp",
+          "alt": "Стандартний сімейний"
+        },
+        {
+          "title": "Стандартний сімейний",
+          "preview": "/images/rooms/family-6-sm.webp",
+          "full": "/images/rooms/family-6.webp",
+          "alt": "Стандартний сімейний"
         },
         {
           "title": "Сімейний напівлюкс",
-          "preview": "/images/rooms/family-semi-lux-1.webp",
+          "preview": "/images/rooms/family-semi-lux-1-sm.webp",
           "full": "/images/rooms/family-semi-lux-1.webp",
           "alt": "Сімейний напівлюкс"
         },
         {
           "title": "Сімейний напівлюкс",
-          "preview": "/images/rooms/family-semi-lux-2.webp",
+          "preview": "/images/rooms/family-semi-lux-2-sm.webp",
           "full": "/images/rooms/family-semi-lux-2.webp",
           "alt": "Сімейний напівлюкс"
         },
         {
+          "title": "Сімейний напівлюкс",
+          "preview": "/images/rooms/family-semi-lux-3-sm.webp",
+          "full": "/images/rooms/family-semi-lux-3.webp",
+          "alt": "Сімейний напівлюкс"
+        },
+        {
+          "title": "Сімейний напівлюкс",
+          "preview": "/images/rooms/family-semi-lux-4-sm.webp",
+          "full": "/images/rooms/family-semi-lux-4.webp",
+          "alt": "Сімейний напівлюкс"
+        },
+        {
+          "title": "Сімейний напівлюкс",
+          "preview": "/images/rooms/family-semi-lux-5-sm.webp",
+          "full": "/images/rooms/family-semi-lux-5.webp",
+          "alt": "Сімейний напівлюкс"
+        },
+        {
+          "title": "Сімейний напівлюкс",
+          "preview": "/images/rooms/family-semi-lux-6-sm.webp",
+          "full": "/images/rooms/family-semi-lux-6.webp",
+          "alt": "Сімейний напівлюкс"
+        },
+        {
           "title": "Сімейний люкс",
-          "preview": "/images/rooms/lux-1.webp",
+          "preview": "/images/rooms/lux-1-sm.webp",
           "full": "/images/rooms/lux-1.webp",
           "alt": "Сімейний люкс"
         },
         {
           "title": "Сімейний люкс",
-          "preview": "/images/rooms/lux-2.webp",
+          "preview": "/images/rooms/lux-2-sm.webp",
           "full": "/images/rooms/lux-2.webp",
           "alt": "Сімейний люкс"
+        },
+        {
+          "title": "Сімейний люкс",
+          "preview": "/images/rooms/lux-3-sm.webp",
+          "full": "/images/rooms/lux-3.webp",
+          "alt": "Сімейний люкс"
+        }
+      ]
+    },
+    {
+      "id": "amenities",
+      "title": "Обладнання номерів",
+      "initialVisible": 3,
+      "items": [
+        {
+          "title": "Санвузол із душовою кабіною",
+          "preview": "/images/rooms/common/bathroom-1-sm.webp",
+          "full": "/images/rooms/common/bathroom-1.webp",
+          "alt": "Санвузол із душовою кабіною"
+        },
+        {
+          "title": "Санвузол",
+          "preview": "/images/rooms/common/bathroom-2-sm.webp",
+          "full": "/images/rooms/common/bathroom-2.webp",
+          "alt": "Санвузол"
+        },
+        {
+          "title": "Енергозберігаючий вимикач з карткою",
+          "preview": "/images/rooms/common/key-card-switch-sm.webp",
+          "full": "/images/rooms/common/key-card-switch.webp",
+          "alt": "Енергозберігаючий вимикач з карткою"
+        },
+        {
+          "title": "Електронний замок на дверях",
+          "preview": "/images/rooms/common/door-lock-sm.webp",
+          "full": "/images/rooms/common/door-lock.webp",
+          "alt": "Електронний замок на дверях"
+        },
+        {
+          "title": "Індивідуальний сейф",
+          "preview": "/images/rooms/common/safe-sm.webp",
+          "full": "/images/rooms/common/safe.webp",
+          "alt": "Індивідуальний сейф"
+        },
+        {
+          "title": "Пульт кондиціонера",
+          "preview": "/images/rooms/common/ac-remote-sm.webp",
+          "full": "/images/rooms/common/ac-remote.webp",
+          "alt": "Пульт кондиціонера"
+        },
+        {
+          "title": "Набір гостинності",
+          "preview": "/images/rooms/common/tea-set-sm.webp",
+          "full": "/images/rooms/common/tea-set.webp",
+          "alt": "Набір гостинності"
         }
       ]
     },
@@ -112,82 +311,81 @@
       "items": [
         {
           "title": "Фасад готелю Newport",
-          "preview": "/images/hotel/facade.webp",
+          "preview": "/images/hotel/facade-sm.webp",
           "full": "/images/hotel/facade.webp",
           "alt": "Фасад готелю Newport"
         },
         {
-          "title": "Вхід до готелю",
-          "preview": "/images/hotel/entrance.webp",
-          "full": "/images/hotel/entrance.webp",
-          "alt": "Вхід до готелю"
-        },
-        {
-          "title": "Рецепція",
-          "preview": "/images/hotel/reception.webp",
-          "full": "/images/hotel/reception.webp",
-          "alt": "Рецепція"
-        },
-        {
-          "title": "Хол та зона очікування",
-          "preview": "/images/hotel/lobby.webp",
+          "title": "Лаунж-зона з каміном",
+          "preview": "/images/hotel/lobby-sm.webp",
           "full": "/images/hotel/lobby.webp",
-          "alt": "Хол та зона очікування"
+          "alt": "Лаунж-зона з каміном"
         },
         {
           "title": "Коридор готелю",
-          "preview": "/images/hotel/corridor-1.webp",
+          "preview": "/images/hotel/corridor-1-sm.webp",
           "full": "/images/hotel/corridor-1.webp",
           "alt": "Коридор готелю"
         },
         {
           "title": "Коридор готелю",
-          "preview": "/images/hotel/corridor-2.webp",
+          "preview": "/images/hotel/corridor-2-sm.webp",
           "full": "/images/hotel/corridor-2.webp",
           "alt": "Коридор готелю"
         },
         {
+          "title": "Коридор готелю",
+          "preview": "/images/hotel/corridor-3-sm.webp",
+          "full": "/images/hotel/corridor-3.webp",
+          "alt": "Коридор готелю"
+        },
+        {
+          "title": "Коридор готелю",
+          "preview": "/images/hotel/corridor-4.webp",
+          "full": "/images/hotel/corridor-4.webp",
+          "alt": "Коридор готелю"
+        },
+        {
+          "title": "Сходи готелю",
+          "preview": "/images/hotel/stairs-1-sm.webp",
+          "full": "/images/hotel/stairs-1.webp",
+          "alt": "Сходи готелю"
+        },
+        {
+          "title": "Сходи готелю",
+          "preview": "/images/hotel/stairs-2-sm.webp",
+          "full": "/images/hotel/stairs-2.webp",
+          "alt": "Сходи готелю"
+        },
+        {
+          "title": "Сходи готелю",
+          "preview": "/images/hotel/stairs-3-sm.webp",
+          "full": "/images/hotel/stairs-3.webp",
+          "alt": "Сходи готелю"
+        },
+        {
           "title": "Скандинавський інтер'єр",
-          "preview": "/images/hotel/interior-1.webp",
+          "preview": "/images/hotel/interior-1-sm.webp",
           "full": "/images/hotel/interior-1.webp",
           "alt": "Скандинавський інтер'єр"
         },
         {
-          "title": "Деталі інтер'єру",
-          "preview": "/images/hotel/interior-2.webp",
+          "title": "Скандинавський інтер'єр",
+          "preview": "/images/hotel/interior-2-sm.webp",
           "full": "/images/hotel/interior-2.webp",
-          "alt": "Деталі інтер'єру"
-        }
-      ]
-    },
-    {
-      "id": "coffee",
-      "title": "Кава",
-      "initialVisible": 3,
-      "items": [
-        {
-          "title": "Кавова зона на рецепції",
-          "preview": "/images/hotel/coffee-point.webp",
-          "full": "/images/hotel/coffee-point.webp",
-          "alt": "Кавова зона на рецепції"
+          "alt": "Скандинавський інтер'єр"
         },
         {
-          "title": "Американо",
-          "preview": "/images/hotel/coffee-americano.webp",
-          "full": "/images/hotel/coffee-americano.webp",
-          "alt": "Американо"
+          "title": "Інтер'єр номера",
+          "preview": "/images/hotel/interior-3.webp",
+          "full": "/images/hotel/interior-3.webp",
+          "alt": "Інтер'єр номера"
         },
         {
-          "title": "Капучино",
-          "preview": "/images/hotel/coffee-cappuccino.webp",
-          "full": "/images/hotel/coffee-cappuccino.webp",
-          "alt": "Капучино"
-        },
-        {
-          "title": "Лате",
-          "preview": "/images/hotel/coffee-latte.webp",
-          "full": "/images/hotel/coffee-latte.webp",
-          "alt": "Лате"
+          "title": "Інтер'єр номера",
+          "preview": "/images/hotel/interior-4.webp",
+          "full": "/images/hotel/interior-4.webp",
+          "alt": "Інтер'єр номера"
         }
       ]
     }

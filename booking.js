@@ -10,7 +10,8 @@ const BOOKING_LABELS = {
         success: 'Заявку успішно надіслано! Черговий адміністратор зв\'яжеться з вами для підтвердження.',
         tooFast: 'Будь ласка, перевірте правильність заповнення форми та спробуйте ще раз.',
         invalidDates: 'Дата виїзду має бути пізнішою за дату заїзду.',
-        failure: 'Не вдалося надіслати заявку онлайн. Будь ласка, зателефонуйте на рецепцію за номером +38 056 375 55 75.',
+        nameTooShort: 'Введіть щонайменше 2 символи.',
+        failure: 'Не вдалося надіслати заявку онлайн. Будь ласка, зателефонуйте на рецепцію за номером +38 056 375 55 75.',
         sending: 'Надсилання...',
         submit: 'Надіслати заявку на бронювання',
         capacity: (max) => `Ця категорія розрахована максимум на ${max} ${max === 1 ? 'гостя' : 'гостей'}. Адміністратор запропонує відповідний варіант.`,
@@ -28,7 +29,8 @@ const BOOKING_LABELS = {
         success: 'Your request has been sent! The duty manager will contact you to confirm the booking.',
         tooFast: 'Please check the form and try again.',
         invalidDates: 'The check-out date must be later than the check-in date.',
-        failure: 'The request could not be sent online. Please call the reception at +38 056 375 55 75.',
+        nameTooShort: 'Please enter at least 2 characters.',
+        failure: 'The request could not be sent online. Please call the reception at +38 056 375 55 75.',
         sending: 'Sending...',
         submit: 'Send booking request',
         capacity: (max) => `This category accommodates up to ${max} ${max === 1 ? 'guest' : 'guests'}. The manager will suggest a suitable option.`,
@@ -95,6 +97,17 @@ document.addEventListener('DOMContentLoaded', async () => {
     const nightsEl = document.getElementById('calc-nights-count');
     const totalEl = document.getElementById('calc-total-price');
     const capacityNote = document.getElementById('capacity-note');
+    const firstNameInput = document.getElementById('guest-first-name');
+    const lastNameInput = document.getElementById('guest-last-name');
+
+    function validateName(input) {
+        const value = input.value.trim();
+        input.setCustomValidity(value.length > 0 && value.length < 2 ? BOOKING_LABELS.nameTooShort : '');
+    }
+
+    [firstNameInput, lastNameInput].forEach(input => {
+        input.addEventListener('input', () => validateName(input));
+    });
 
     const roomParam = new URLSearchParams(window.location.search).get('room');
     if (roomParam && Array.from(roomSelect.options).some(option => option.value === roomParam)) {
@@ -170,6 +183,13 @@ document.addEventListener('DOMContentLoaded', async () => {
             return;
         }
 
+        validateName(firstNameInput);
+        validateName(lastNameInput);
+        if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+        }
+
         if ((Date.now() - pageLoadedAt) / 1000 < BOOKING_MIN_FILL_SECONDS) {
             setStatus(statusBox, 'error', BOOKING_LABELS.tooFast);
             return;
@@ -184,8 +204,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         submitBtn.textContent = BOOKING_LABELS.sending;
         setStatus(statusBox, '', '');
 
-        const lastName = document.getElementById('guest-last-name').value.trim();
-        const firstName = document.getElementById('guest-first-name').value.trim();
+        const lastName = lastNameInput.value.trim();
+        const firstName = firstNameInput.value.trim();
 
         const payload = {
             name: `${lastName} ${firstName}`.trim(),

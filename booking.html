@@ -19,7 +19,7 @@
     <meta property="og:title" content="Бронювання — Newport Hotel">
     <meta property="og:description" content="Залиште заявку на бронювання, і адміністратор підтвердить її найближчим часом.">
     <meta property="og:url" content="https://newport.dp.ua/booking">
-    <meta property="og:image" content="https://newport.dp.ua/images/hotel/entrance.webp">
+    <meta property="og:image" content="https://newport.dp.ua/images/hotel/facade.webp">
     <link rel="icon" type="image/png" sizes="32x32" href="/images/icon.png">
     <link rel="preload" href="/fonts/Montserrat-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/style.css">
@@ -45,11 +45,11 @@
                     <div class="booking-grid">
                         <div>
                             <label class="field-label" for="guest-last-name">Прізвище *</label>
-                            <input class="field-input" type="text" id="guest-last-name" name="lastName" autocomplete="family-name" maxlength="80" required placeholder="Шевченко">
+                            <input class="field-input" type="text" id="guest-last-name" name="lastName" autocomplete="family-name" minlength="2" maxlength="80" required placeholder="Шевченко">
                         </div>
                         <div>
                             <label class="field-label" for="guest-first-name">Ім'я *</label>
-                            <input class="field-input" type="text" id="guest-first-name" name="firstName" autocomplete="given-name" maxlength="80" required placeholder="Олександр">
+                            <input class="field-input" type="text" id="guest-first-name" name="firstName" autocomplete="given-name" minlength="2" maxlength="80" required placeholder="Олександр">
                         </div>
                         <div>
                             <label class="field-label" for="guest-phone">Номер телефону *</label>
