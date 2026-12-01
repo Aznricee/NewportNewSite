@@ -196,7 +196,7 @@
         "/images/rooms/double-plus-3.webp",
         "/images/rooms/double-plus-4.webp"
       ],
-      "visible": true
+      "visible": false
     },
     {
       "id": "apartments",
