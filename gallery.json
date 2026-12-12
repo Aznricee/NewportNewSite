@@ -311,13 +311,13 @@
       "items": [
         {
           "title": "Фасад готелю Newport",
-          "preview": "/images/hotel/facade-sm.webp",
+          "preview": "/images/hotel/facade.webp",
           "full": "/images/hotel/facade.webp",
           "alt": "Фасад готелю Newport"
         },
         {
           "title": "Лаунж-зона з каміном",
-          "preview": "/images/hotel/lobby-sm.webp",
+          "preview": "/images/hotel/lobby.webp",
           "full": "/images/hotel/lobby.webp",
           "alt": "Лаунж-зона з каміном"
         },
@@ -371,7 +371,7 @@
         },
         {
           "title": "Скандинавський інтер'єр",
-          "preview": "/images/hotel/interior-2-sm.webp",
+          "preview": "/images/hotel/interior-2.webp",
           "full": "/images/hotel/interior-2.webp",
           "alt": "Скандинавський інтер'єр"
         },
