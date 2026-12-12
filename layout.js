@@ -6,6 +6,15 @@ const SITE_CONTACTS = {
     ],
     telegram: 'https://t.me/newporthotel',
     viber: 'viber://chat?number=%2B380984676959',
+    // Other hotels in the footer. url: null shows the name as "coming soon" without a link.
+    sisterHotels: [
+        { name: 'Sleeport', url: 'https://sleeport.dp.ua/' },
+        { name: 'Hiport apart', url: null }
+    ],
+    developer: {
+        name: { uk: 'Кравченко Руслан', en: 'Kravchenko Ruslan' },
+        url: 'https://aznricee.github.io/'
+    },
     mapQuery: 'https://www.google.com/maps?q=%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE,+%D0%B2%D1%83%D0%BB.+%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%86%D1%8C%D0%BA%D0%B0,+66%D0%B0&output=embed'
 };
 
@@ -37,7 +46,10 @@ const SITE_TEXT = {
         mapTitle: 'Розташування готелю Newport на Google Maps',
         rights: 'Усі права захищено.',
         privacy: 'Політика конфіденційності',
-        rules: 'Правила проживання та бронювання'
+        rules: 'Правила проживання та бронювання',
+        sisterHotels: 'Наші інші готелі',
+        comingSoon: 'незабаром',
+        developedBy: 'Розробка сайту:'
     },
     en: {
         home: '/en/',
@@ -64,7 +76,10 @@ const SITE_TEXT = {
         mapTitle: 'Newport Hotel location on Google Maps',
         rights: 'All rights reserved.',
         privacy: 'Privacy Policy',
-        rules: 'Accommodation & Booking Rules'
+        rules: 'Accommodation & Booking Rules',
+        sisterHotels: 'Our other hotels',
+        comingSoon: 'coming soon',
+        developedBy: 'Website by'
     }
 }[SITE_LANG];
 
@@ -200,6 +215,11 @@ class SiteFooter extends HTMLElement {
         const navLinks = SITE_TEXT.nav.map(([href, label]) => `<a href="${href}">${label}</a>`).join('');
         const phoneLinks = SITE_CONTACTS.phones.map(phone => `<a href="tel:${phone.tel}">${phone.display}</a>`).join('');
         const year = new Date().getFullYear();
+        const sisterHotels = SITE_CONTACTS.sisterHotels.map(hotel => hotel.url
+            ? `<a href="${hotel.url}" target="_blank" rel="noopener">${hotel.name} ↗</a>`
+            : `<span class="footer-hotel-soon">${hotel.name} <small>(${SITE_TEXT.comingSoon})</small></span>`
+        ).join('');
+        const developer = SITE_CONTACTS.developer;
 
         this.innerHTML = `
         <footer class="footer">
@@ -207,6 +227,10 @@ class SiteFooter extends HTMLElement {
                 <div class="footer-column footer-about">
                     <a href="${SITE_TEXT.home}" class="footer-logo">Newport</a>
                     <p>${SITE_TEXT.footerTagline}</p>
+                    <div class="footer-hotels">
+                        <span class="footer-hotels-title">${SITE_TEXT.sisterHotels}</span>
+                        ${sisterHotels}
+                    </div>
                 </div>
                 <div class="footer-column">
                     <h3>${SITE_TEXT.footerNav}</h3>
@@ -235,6 +259,7 @@ class SiteFooter extends HTMLElement {
                 <p>© ${year} Newport. ${SITE_TEXT.rights}</p>
                 <a href="${SITE_TEXT.prefix}/rules">${SITE_TEXT.rules}</a>
                 <a href="${SITE_TEXT.prefix}/privacy">${SITE_TEXT.privacy}</a>
+                <p class="footer-developer">${SITE_TEXT.developedBy} <a href="${developer.url}" target="_blank" rel="noopener">${developer.name[SITE_LANG]}</a></p>
             </div>
         </footer>
         `;
