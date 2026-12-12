@@ -1,4 +1,4 @@
-const BOOKING_ENDPOINT = 'newport-booking-api.kravchenkoruslan2005.workers.dev';
+const BOOKING_ENDPOINT = 'https://newport-booking-api.kravchenkoruslan2005.workers.dev';
 const BOOKING_MIN_FILL_SECONDS = 3;
 const BOOKING_LANG = document.documentElement.lang === 'en' ? 'en' : 'uk';
 const BOOKING_PREFIX = BOOKING_LANG === 'en' ? '/en' : '';
