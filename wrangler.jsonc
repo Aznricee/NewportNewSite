@@ -1,0 +1,17 @@
+{
+  // Static Newport Hotel site served as Workers Static Assets.
+  // Deployed by Workers Builds (`npx wrangler deploy`) on every push to main.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "newport-site",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./",
+    // /about.html -> /about, nested folders get a trailing slash (same as before)
+    "html_handling": "auto-trailing-slash",
+    // Unknown URLs get the nearest 404.html (/en/... -> en/404.html) with status 404
+    "not_found_handling": "404-page"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
