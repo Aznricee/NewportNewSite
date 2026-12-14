@@ -4,7 +4,7 @@ const DETAILS_PREFIX = DETAILS_LANG === 'en' ? '/en' : '';
 const DETAILS_CONFIG = {
     dataUrl: `${DETAILS_PREFIX}/rooms.json`,
     bookingPath: `${DETAILS_PREFIX}/booking`,
-    siteUrl: 'https://newport.dp.ua',
+    siteUrl: 'https://newporthotel.dp.ua',
     roomsPath: `${DETAILS_PREFIX}/rooms`,
     locale: 'uk-UA',
     labels: {
