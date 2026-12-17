@@ -6,6 +6,7 @@ const GALLERY_LABELS = {
         all: 'Усі фото',
         showMore: 'Показати більше фото',
         showLess: 'Згорнути фото',
+        of: 'з',
         loadError: 'Не вдалося завантажити фотографії галереї. Спробуйте оновити сторінку.',
         count(count) {
             const mod10 = count % 10;
@@ -20,6 +21,7 @@ const GALLERY_LABELS = {
         all: 'All photos',
         showMore: 'Show more photos',
         showLess: 'Show fewer photos',
+        of: 'of',
         loadError: 'Gallery photos could not be loaded. Please refresh the page.',
         count(count) {
             return count === 1 ? '1 photo' : `${count} photos`;
@@ -27,11 +29,32 @@ const GALLERY_LABELS = {
     }
 }[GALLERY_LANG];
 
+/* Lightbox with browsing inside the category (buttons, ←/→ keys, Esc) */
 function initGalleryLightbox() {
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightbox-img');
     const lightboxCaption = document.getElementById('lightbox-caption');
     const lightboxClose = document.getElementById('lightbox-close');
+    const lightboxPrev = document.getElementById('lightbox-prev-btn');
+    const lightboxNext = document.getElementById('lightbox-next-btn');
+
+    let items = [];
+    let index = 0;
+
+    const render = () => {
+        const item = items[index];
+        lightboxImg.src = item.full || item.preview;
+        lightboxImg.alt = item.alt || item.title || '';
+        lightboxCaption.textContent = items.length > 1
+            ? `${item.title || ''} (${index + 1} ${GALLERY_LABELS.of} ${items.length})`
+            : (item.title || '');
+    };
+
+    const step = (delta) => {
+        if (items.length <= 1) return;
+        index = (index + delta + items.length) % items.length;
+        render();
+    };
 
     const close = () => {
         lightbox.classList.remove('active');
@@ -40,17 +63,30 @@ function initGalleryLightbox() {
     };
 
     lightboxClose.addEventListener('click', close);
+    lightboxPrev.addEventListener('click', (event) => {
+        event.stopPropagation();
+        step(-1);
+    });
+    lightboxNext.addEventListener('click', (event) => {
+        event.stopPropagation();
+        step(1);
+    });
     lightbox.addEventListener('click', (event) => {
         if (event.target === lightbox) close();
     });
     document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && lightbox.classList.contains('active')) close();
+        if (!lightbox.classList.contains('active')) return;
+        if (event.key === 'Escape') close();
+        if (event.key === 'ArrowLeft') step(-1);
+        if (event.key === 'ArrowRight') step(1);
     });
 
-    return (fullUrl, captionText) => {
-        lightboxImg.src = fullUrl;
-        lightboxImg.alt = captionText || '';
-        lightboxCaption.textContent = captionText || '';
+    return (categoryItems, startIndex) => {
+        items = categoryItems;
+        index = startIndex;
+        lightboxPrev.hidden = items.length <= 1;
+        lightboxNext.hidden = items.length <= 1;
+        render();
         lightbox.classList.add('active');
         document.body.style.overflow = 'hidden';
     };
@@ -93,7 +129,7 @@ function createGallerySection(category, openLightbox) {
         caption.textContent = item.title;
 
         card.append(img, caption);
-        card.addEventListener('click', () => openLightbox(item.full, item.title));
+        card.addEventListener('click', () => openLightbox(category.items, index));
         grid.appendChild(card);
         return card;
     });
