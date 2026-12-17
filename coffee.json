@@ -7,7 +7,7 @@
   "items": [
     {
       "id": "americano",
-      "price": null,
+      "price": 30,
       "image": "/images/hotel/coffee-americano.webp",
       "name": {
         "uk": "Американо",
@@ -20,7 +20,7 @@
     },
     {
       "id": "cappuccino",
-      "price": null,
+      "price": 40,
       "image": "/images/hotel/coffee-cappuccino.webp",
       "name": {
         "uk": "Капучино",
@@ -33,7 +33,7 @@
     },
     {
       "id": "latte",
-      "price": null,
+      "price": 45,
       "image": "/images/hotel/coffee-latte.webp",
       "name": {
         "uk": "Лате",
