@@ -268,3 +268,57 @@ class SiteFooter extends HTMLElement {
 
 customElements.define('site-header', SiteHeader);
 customElements.define('site-footer', SiteFooter);
+
+// Typography: keep short words, numbers and dashes glued to the next/previous
+// word with a non-breaking space, so lines don't end with "у", "з", "та", "1600×2000" etc.
+// Also runs on content that pages render later from JSON (rooms, coffee, FAQ…).
+(function () {
+    const NBSP = ' ';
+    const SHORT = "(?:[A-Za-zА-Яа-яІіЇїЄєҐґ']{1,2}|для|від|без|при|над|під|про|між|або|але|щоб|the|and|for|but|nor|per)";
+    const SHORT_WORD = new RegExp(`(^|[\\s(«"„“])(${SHORT}) (?=\\S)`, 'g');
+    const NUMBER = /(\d[\d.,×x]*) (?=[^\s\d])/g;          // "12 м²", "200 грн", "1600×2000 мм"
+    const DASH = / (—|–)/g;                                 // never start a line with a dash
+    const SKIP = new Set(['SCRIPT', 'STYLE', 'TEXTAREA', 'INPUT', 'SELECT', 'OPTION', 'CODE', 'PRE']);
+
+    function fixText(text) {
+        let prev;
+        let out = text;
+        do {
+            prev = out;
+            out = out.replace(SHORT_WORD, `$1$2${NBSP}`);
+        } while (out !== prev);
+        return out.replace(NUMBER, `$1${NBSP}`).replace(DASH, `${NBSP}$1`);
+    }
+
+    function fixTree(root) {
+        if (!root) return;
+        if (root.nodeType === Node.TEXT_NODE) {
+            const fixed = fixText(root.data);
+            if (fixed !== root.data) root.data = fixed;
+            return;
+        }
+        if (root.nodeType !== Node.ELEMENT_NODE || SKIP.has(root.tagName)) return;
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+            acceptNode: node => (node.data.trim() && !SKIP.has(node.parentElement.tagName))
+                ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT
+        });
+        const nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        nodes.forEach(fixTree);
+    }
+
+    function start() {
+        const main = document.querySelector('main');
+        if (!main) return;
+        fixTree(main);
+        new MutationObserver(records => {
+            records.forEach(record => record.addedNodes.forEach(fixTree));
+        }).observe(main, { childList: true, subtree: true });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', start);
+    } else {
+        start();
+    }
+})();

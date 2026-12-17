@@ -3454,3 +3454,24 @@ a[href^="tel:"]:not(.about-button):not(.about-text-link) {
 .booking-period-warning[hidden] {
     display: none;
 }
+
+/* Typography: balanced headings (no single word on the last line) and
+   fewer orphans in body text. Ignored by browsers that don't support it. */
+h1,
+h2,
+h3,
+.page-title,
+.section-title {
+    text-wrap: balance;
+}
+
+p,
+li,
+.content-text {
+    text-wrap: pretty;
+}
+
+/* Room description: line breaks from rooms.json ("\n") start a new line */
+#room-full-description {
+    white-space: pre-line;
+}
