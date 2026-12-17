@@ -71,6 +71,9 @@ document.addEventListener('DOMContentLoaded', async () => {
         loadingEl.style.display = 'none';
         contentEl.style.display = 'none';
         errorEl.style.display = 'block';
+        // Missing or unknown ?category= has no room to show: keep it out of the index.
+        const robots = document.head.querySelector('meta[name="robots"]');
+        if (robots) robots.setAttribute('content', 'noindex, follow');
     }
 
     function updateLightboxView() {
@@ -194,18 +197,26 @@ document.addEventListener('DOMContentLoaded', async () => {
         const query = `?category=${encodeURIComponent(room.id)}`;
         const ukUrl = `${DETAILS_CONFIG.siteUrl}/room-details${query}`;
         const enUrl = `${DETAILS_CONFIG.siteUrl}/en/room-details${query}`;
-        const links = {
-            'link[rel="canonical"]': DETAILS_LANG === 'en' ? enUrl : ukUrl,
-            'link[rel="alternate"][hreflang="uk"]': ukUrl,
-            'link[rel="alternate"][hreflang="en"]': enUrl,
-            'link[rel="alternate"][hreflang="x-default"]': ukUrl,
-            'meta[property="og:url"]': DETAILS_LANG === 'en' ? enUrl : ukUrl
-        };
+        // The HTML has no static canonical/hreflang/og:url on purpose: a static
+        // /room-details canonical would conflict with the per-room URLs in the
+        // sitemap. They are created here once the room is known.
+        const tags = [
+            ['link', { rel: 'canonical' }, 'href', DETAILS_LANG === 'en' ? enUrl : ukUrl],
+            ['link', { rel: 'alternate', hreflang: 'uk' }, 'href', ukUrl],
+            ['link', { rel: 'alternate', hreflang: 'en' }, 'href', enUrl],
+            ['link', { rel: 'alternate', hreflang: 'x-default' }, 'href', ukUrl],
+            ['meta', { property: 'og:url' }, 'content', DETAILS_LANG === 'en' ? enUrl : ukUrl]
+        ];
 
-        Object.entries(links).forEach(([selector, value]) => {
-            const element = document.head.querySelector(selector);
-            if (!element) return;
-            element.setAttribute(element.tagName === 'META' ? 'content' : 'href', value);
+        tags.forEach(([tagName, attrs, valueAttr, value]) => {
+            const selector = tagName + Object.entries(attrs).map(([k, v]) => `[${k}="${v}"]`).join('');
+            let element = document.head.querySelector(selector);
+            if (!element) {
+                element = document.createElement(tagName);
+                Object.entries(attrs).forEach(([k, v]) => element.setAttribute(k, v));
+                document.head.appendChild(element);
+            }
+            element.setAttribute(valueAttr, value);
         });
 
         const ogImage = document.head.querySelector('meta[property="og:image"]');
