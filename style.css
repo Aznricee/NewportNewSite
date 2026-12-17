@@ -3424,3 +3424,33 @@ a[href^="tel:"]:not(.about-button):not(.about-text-link) {
     font-weight: 600;
     color: var(--color-primary-hover);
 }
+
+/* Price / service notice (content from /notice.json, hidden when empty) */
+.site-notice {
+    margin: 0 0 32px;
+    padding: 16px 20px;
+    background: var(--color-bg-muted);
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-primary);
+    border-radius: 6px;
+    color: var(--color-text-heading);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.55;
+}
+
+.booking-period-warning {
+    margin: 0;
+    padding: 12px 16px;
+    background: #fff8e6;
+    border: 1px solid #f3d48a;
+    border-radius: 6px;
+    color: #6b4a00;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.site-notice[hidden],
+.booking-period-warning[hidden] {
+    display: none;
+}
