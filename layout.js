@@ -1,4 +1,6 @@
 const SITE_CONTACTS = {
+    name: 'Newport',
+    menuBreakpoint: 992, // the same width as the burger menu media query in style.css
     email: 'newport.dnk@gmail.com',
     phones: [
         { display: '+38 095 467 69 59', tel: '+380954676959' },
@@ -6,16 +8,13 @@ const SITE_CONTACTS = {
     ],
     telegram: 'https://t.me/newporthotel',
     viber: 'viber://chat?number=%2B380984676959',
-    // Other hotels in the footer. url: null shows the name as "coming soon" without a link.
-    sisterHotels: [
+    // Other hotels in the footer. An empty url shows the name without a working link
+    partners: [
         { name: 'Sleeport', url: 'https://sleeport.dp.ua/' },
-        { name: 'Hiport apart', url: null }
+        { name: 'Hiport apart', url: '' }
     ],
-    developer: {
-        name: { uk: 'Кравченко Руслан', en: 'Kravchenko Ruslan' },
-        url: 'https://aznricee.github.io/'
-    },
-    mapQuery: 'https://www.google.com/maps?q=%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE,+%D0%B2%D1%83%D0%BB.+%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%86%D1%8C%D0%BA%D0%B0,+66%D0%B0&output=embed'
+    developerUrl: 'https://aznricee.github.io/',
+    mapEmbed: 'https://www.google.com/maps?q=%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE,+%D0%B2%D1%83%D0%BB.+%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%86%D1%8C%D0%BA%D0%B0,+66%D0%B0&output=embed'
 };
 
 const SITE_LANG = document.documentElement.lang === 'en' ? 'en' : 'uk';
@@ -25,7 +24,8 @@ const SITE_TEXT = {
         home: '/',
         prefix: '',
         copyPrompt: 'Скопіюйте номер телефону:',
-        copied: 'Скопійовано',
+        copied: 'Скопійовано ✓',
+        copyTitle: 'Натисніть, щоб скопіювати номер',
         openMenu: 'Відкрити меню',
         logoAlt: 'Готель Newport',
         nav: [
@@ -47,39 +47,42 @@ const SITE_TEXT = {
         rights: 'Усі права захищено.',
         privacy: 'Політика конфіденційності',
         rules: 'Правила проживання та бронювання',
-        sisterHotels: 'Наші інші готелі',
-        comingSoon: 'незабаром',
-        developedBy: 'Розробка сайту:'
+        footerPartners: 'Наші інші готелі',
+        partnerSoon: 'Сайт незабаром',
+        developerLabel: 'Розробка сайту:',
+        developerName: 'Кравченко Руслан'
     },
     en: {
         home: '/en/',
         prefix: '/en',
         copyPrompt: 'Copy the phone number:',
-        copied: 'Copied',
+        copied: 'Copied ✓',
+        copyTitle: 'Click to copy the number',
         openMenu: 'Open menu',
         logoAlt: 'Newport Hotel',
         nav: [
             ['/en/about', 'About'],
             ['/en/rooms', 'Rooms'],
             ['/en/gallery', 'Gallery'],
-            ['/en/coop', 'Corporate Clients'],
+            ['/en/coop', 'Corporate clients'],
             ['/en/contacts', 'Contacts'],
-            ['/en/rules', 'Hotel Rules']
+            ['/en/rules', 'Hotel rules']
         ],
-        bookShort: 'Book Now',
-        bookLong: 'Book a Room',
+        bookShort: 'Book now',
+        bookLong: 'Book a room',
         footerTagline: 'A cozy hotel in the centre of Dnipro<br>for work, travel and rest.',
         footerNav: 'Navigation',
         footerContacts: 'Contacts',
-        footerAddressTitle: 'Our Address',
+        footerAddressTitle: 'Our address',
         address: '66a Starokozatska St., Dnipro',
         mapTitle: 'Newport Hotel location on Google Maps',
         rights: 'All rights reserved.',
-        privacy: 'Privacy Policy',
-        rules: 'Accommodation & Booking Rules',
-        sisterHotels: 'Our other hotels',
-        comingSoon: 'coming soon',
-        developedBy: 'Website by'
+        privacy: 'Privacy policy',
+        rules: 'Accommodation and booking rules',
+        footerPartners: 'Our other hotels',
+        partnerSoon: 'Website coming soon',
+        developerLabel: 'Website by',
+        developerName: 'Kravchenko Ruslan'
     }
 }[SITE_LANG];
 
@@ -96,32 +99,49 @@ function getAlternateLanguageUrl() {
     const query = window.location.search || '';
 
     if (SITE_LANG === 'en') {
-        const slug = path.replace(/^\/en\/?/, '');
-        return `/${slug}${query}`;
+        return `/${path.replace(/^\/en\/?/, '')}${query}`;
     }
 
     const slug = path === '/' ? '' : path.replace(/^\//, '');
     return `${slug ? `/en/${slug}` : '/en/'}${query}`;
 }
 
-async function copyPhone(button) {
-    const phone = button.dataset.phone;
-    try {
-        await navigator.clipboard.writeText(phone);
-        const original = button.textContent;
-        button.textContent = SITE_TEXT.copied;
-        setTimeout(() => {
-            button.textContent = original;
-        }, 1500);
-    } catch (error) {
-        window.prompt(SITE_TEXT.copyPrompt, phone);
-    }
+// Header phone: a call link on phones (touch only and a small screen), a copy button elsewhere
+const IS_PHONE = window.matchMedia('(hover: none) and (pointer: coarse)').matches
+    && Math.min(window.screen.width, window.screen.height) <= 600;
+
+function phoneItem(phone, extraClass = '') {
+    return IS_PHONE
+        ? `<a class="phone-copy${extraClass}" href="tel:${phone.tel}">${phone.display}</a>`
+        : `<button class="phone-copy${extraClass}" type="button" data-phone="${phone.display}" title="${SITE_TEXT.copyTitle}" aria-live="polite">${phone.display}</button>`;
 }
 
-// Header phones: a tap on a touch screen starts a call, a mouse click copies the number.
+async function copyPhone(button) {
+    const phone = button.dataset.phone;
+
+    try {
+        await navigator.clipboard.writeText(phone);
+    } catch (error) {
+        try {
+            window.prompt(SITE_TEXT.copyPrompt, phone);
+        } catch (promptError) {
+            window.location.href = `tel:${phone.replace(/\s+/g, '')}`;
+        }
+        return;
+    }
+
+    clearTimeout(button._copyTimer);
+    button.textContent = SITE_TEXT.copied;
+    button.classList.add('copied');
+    button._copyTimer = setTimeout(() => {
+        button.textContent = phone;
+        button.classList.remove('copied');
+    }, 1500);
+}
+
 class SiteHeader extends HTMLElement {
     connectedCallback() {
-        const [mainPhone, mobilePhone] = SITE_CONTACTS.phones;
+        const [mainPhone, secondPhone] = SITE_CONTACTS.phones;
         const navLinks = SITE_TEXT.nav.map(([href, label]) => `<a href="${href}">${label}</a>`).join('');
 
         this.innerHTML = `
@@ -130,25 +150,28 @@ class SiteHeader extends HTMLElement {
                 <div class="top-bar-container">
                     <div class="phone-numbers">
                         <a href="mailto:${SITE_CONTACTS.email}">${SITE_CONTACTS.email}</a>
-                        <a class="phone-copy" href="tel:${mainPhone.tel}" data-phone="${mainPhone.display}">${mainPhone.display}</a>
-                        <a class="phone-copy secondary-phone" href="tel:${mobilePhone.tel}" data-phone="${mobilePhone.display}">${mobilePhone.display}</a>
+                        ${phoneItem(mainPhone)}
+                        ${phoneItem(secondPhone, ' secondary-phone')}
                     </div>
                     <div class="language-switch">
-                        <a href="/" class="${SITE_LANG === 'uk' ? 'active' : ''}" data-lang="uk">UA</a>
+                        <a href="/" class="${SITE_LANG === 'uk' ? 'active' : ''}" data-lang="uk" hreflang="uk">UA</a>
                         <span>|</span>
-                        <a href="/en/" class="${SITE_LANG === 'en' ? 'active' : ''}" data-lang="en">EN</a>
+                        <a href="/en/" class="${SITE_LANG === 'en' ? 'active' : ''}" data-lang="en" hreflang="en">EN</a>
                     </div>
                 </div>
             </div>
+
             <div class="main-header">
                 <div class="header-container">
                     <a href="${SITE_TEXT.home}" class="logo">
                         <img src="/images/logo.webp" alt="${SITE_TEXT.logoAlt}" height="40">
                     </a>
+
                     <nav class="navigation" id="main-navigation">
                         ${navLinks}
                         <a href="${SITE_TEXT.prefix}/booking" class="mobile-booking-link">${SITE_TEXT.bookLong}</a>
                     </nav>
+
                     <div class="header-actions">
                         <a href="${SITE_TEXT.prefix}/booking" class="booking-button desktop-booking-button">${SITE_TEXT.bookShort}</a>
                         <button class="burger-menu-btn" id="burger-btn" type="button" aria-label="${SITE_TEXT.openMenu}" aria-expanded="false" aria-controls="main-navigation">
@@ -162,18 +185,15 @@ class SiteHeader extends HTMLElement {
         </header>
         `;
 
-        this.querySelectorAll('.phone-copy').forEach(button => {
-            button.addEventListener('click', event => {
-                if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-                event.preventDefault();
-                copyPhone(button);
-            });
+        this.querySelectorAll('button.phone-copy').forEach(button => {
+            button.addEventListener('click', () => copyPhone(button));
         });
 
         this.initMobileMenu();
         this.initCompactHeader();
         this.highlightActiveLink();
-        this.setupLanguageSwitcher();
+        this.querySelector(`.language-switch a[data-lang="${SITE_LANG === 'en' ? 'uk' : 'en'}"]`)
+            .setAttribute('href', getAlternateLanguageUrl());
     }
 
     initMobileMenu() {
@@ -197,30 +217,34 @@ class SiteHeader extends HTMLElement {
             if (event.key === 'Escape' && navigation.classList.contains('open')) toggleMenu(false);
         });
         window.addEventListener('resize', () => {
-            if (window.innerWidth > 992 && navigation.classList.contains('open')) toggleMenu(false);
+            if (window.innerWidth > SITE_CONTACTS.menuBreakpoint && navigation.classList.contains('open')) toggleMenu(false);
         });
     }
 
-    // The top bar slides away while the visitor scrolls down and comes back after 80px of
-    // scrolling up, or near the top of the page. "turn" is the point where the scroll last
-    // changed direction; the distances keep small finger movements from toggling the bar.
-    // While the mobile menu is open the header stays full: a transform on .header would
-    // break the menu's fixed position.
+    // The top bar slides away when scrolling down past 120px. It returns after 80px of scrolling
+    // up or near the top of the page. turnY is where the scroll direction last changed; limiting
+    // y to the page height ignores the bounce at the end of the page on iPhones.
+    // While the mobile menu is open the header stays full. The menu hangs from the bottom edge
+    // of the header (style.css), so there is never a gap between them.
     initCompactHeader() {
         const header = this.querySelector('.header');
-        let turn = window.scrollY;
-        const update = () => {
-            if (document.body.classList.contains('menu-locked')) return;
-            const y = window.scrollY;
+        let lastY = window.scrollY;
+        let turnY = lastY;
+        window.addEventListener('scroll', () => {
+            const maxY = document.documentElement.scrollHeight - window.innerHeight;
+            const y = Math.max(0, Math.min(window.scrollY, maxY));
             const compact = header.classList.contains('header-compact');
-            turn = compact ? Math.max(turn, y) : Math.min(turn, y);
-            const shouldSwitch = compact ? y < 40 || turn - y > 80 : y > 120 && y - turn > 40;
-            if (!shouldSwitch) return;
-            header.classList.toggle('header-compact', !compact);
-            turn = y;
-        };
-        window.addEventListener('scroll', update, { passive: true });
-        update();
+            if (compact ? y > lastY : y < lastY) turnY = y;
+            lastY = y;
+            if (document.body.classList.contains('menu-locked')) return;
+            if (compact && (y <= 40 || turnY - y >= 80)) {
+                header.classList.remove('header-compact');
+                turnY = y;
+            } else if (!compact && y > 120 && y - turnY >= 20) {
+                header.classList.add('header-compact');
+                turnY = y;
+            }
+        }, { passive: true });
     }
 
     highlightActiveLink() {
@@ -232,39 +256,39 @@ class SiteHeader extends HTMLElement {
             }
         });
     }
-
-    setupLanguageSwitcher() {
-        const target = this.querySelector(`.language-switch a[data-lang="${SITE_LANG === 'en' ? 'uk' : 'en'}"]`);
-        target.setAttribute('href', getAlternateLanguageUrl());
-    }
 }
 
 class SiteFooter extends HTMLElement {
     connectedCallback() {
         const navLinks = SITE_TEXT.nav.map(([href, label]) => `<a href="${href}">${label}</a>`).join('');
-        const phoneLinks = SITE_CONTACTS.phones.map(phone => `<a href="tel:${phone.tel}">${phone.display}</a>`).join('');
-        const year = new Date().getFullYear();
-        const sisterHotels = SITE_CONTACTS.sisterHotels.map(hotel => hotel.url
-            ? `<a href="${hotel.url}" target="_blank" rel="noopener">${hotel.name} ↗</a>`
-            : `<span class="footer-hotel-soon">${hotel.name} <small>(${SITE_TEXT.comingSoon})</small></span>`
+        // Only for a site whose main menu has no link to the rules
+        const rulesLink = SITE_TEXT.rulesLink
+            ? `<a href="${SITE_TEXT.rulesLink[0]}">${SITE_TEXT.rulesLink[1]}</a>`
+            : '';
+        const partnerLinks = SITE_CONTACTS.partners.map(({ name, url }) => url
+            ? `<a href="${url}" target="_blank" rel="noopener">${name} ↗</a>`
+            : `<a href="#" class="footer-partner-placeholder" aria-disabled="true" title="${SITE_TEXT.partnerSoon}">${name}</a>`
         ).join('');
-        const developer = SITE_CONTACTS.developer;
+        const phoneLinks = SITE_CONTACTS.phones.map(phone => `<a href="tel:${phone.tel}">${phone.display}</a>`).join('');
 
         this.innerHTML = `
         <footer class="footer">
             <div class="footer-container">
                 <div class="footer-column footer-about">
-                    <a href="${SITE_TEXT.home}" class="footer-logo">Newport</a>
+                    <a href="${SITE_TEXT.home}" class="footer-logo">${SITE_CONTACTS.name}</a>
                     <p>${SITE_TEXT.footerTagline}</p>
-                    <div class="footer-hotels">
-                        <span class="footer-hotels-title">${SITE_TEXT.sisterHotels}</span>
-                        ${sisterHotels}
+                    <div class="footer-partners">
+                        <h3>${SITE_TEXT.footerPartners}</h3>
+                        ${partnerLinks}
                     </div>
                 </div>
+
                 <div class="footer-column">
                     <h3>${SITE_TEXT.footerNav}</h3>
                     ${navLinks}
+                    ${rulesLink}
                 </div>
+
                 <div class="footer-column">
                     <h3>${SITE_TEXT.footerContacts}</h3>
                     ${phoneLinks}
@@ -276,22 +300,28 @@ class SiteFooter extends HTMLElement {
                         <a href="${SITE_CONTACTS.viber}" target="_blank" rel="noopener noreferrer">Viber ↗</a>
                     </div>
                 </div>
+
                 <div class="footer-column">
                     <h3>${SITE_TEXT.footerAddressTitle}</h3>
                     <p>${SITE_TEXT.address}</p>
                     <div class="footer-map-wrapper">
-                        <iframe src="${SITE_CONTACTS.mapQuery}" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="${SITE_TEXT.mapTitle}"></iframe>
+                        <iframe src="${SITE_CONTACTS.mapEmbed}" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="${SITE_TEXT.mapTitle}"></iframe>
                     </div>
                 </div>
             </div>
+
             <div class="footer-bottom">
-                <p>© ${year} Newport. ${SITE_TEXT.rights}</p>
+                <p>© ${new Date().getFullYear()} ${SITE_CONTACTS.name}. ${SITE_TEXT.rights}</p>
                 <a href="${SITE_TEXT.prefix}/rules">${SITE_TEXT.rules}</a>
                 <a href="${SITE_TEXT.prefix}/privacy">${SITE_TEXT.privacy}</a>
-                <p class="footer-developer">${SITE_TEXT.developedBy} <a href="${developer.url}" target="_blank" rel="noopener">${developer.name[SITE_LANG]}</a></p>
+                <p class="footer-developer">${SITE_TEXT.developerLabel} <a href="${SITE_CONTACTS.developerUrl}" target="_blank" rel="noopener">${SITE_TEXT.developerName}</a></p>
             </div>
         </footer>
         `;
+
+        this.querySelectorAll('.footer-partner-placeholder').forEach(link => {
+            link.addEventListener('click', event => event.preventDefault());
+        });
     }
 }
 

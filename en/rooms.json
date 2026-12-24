@@ -22,11 +22,11 @@
   "rooms": [
     {
       "id": "single",
-      "name": "Single Standard",
+      "name": "Standard Single Room",
       "description": "A compact, well-planned room for solo travellers and business trips.",
       "fullDescription": "A cozy 12 m² single room with an ergonomic layout.\nIt combines a sleeping area with an orthopaedic mattress, a proper workspace and a private bathroom with a shower.\nHypoallergenic Belgian carpet and stripe-satin bed linen create a homely feel.",
       "area": "12",
-      "capacity": "1 guest",
+      "capacity": "up to 1 guest",
       "bedType": "Single bed 900×2000 mm",
       "features": [
         "Single bed with orthopaedic mattress",
@@ -47,7 +47,7 @@
       "price": 1249,
       "priceExtended": null,
       "image": "/images/rooms/single-1.webp",
-      "imageAlt": "Single Standard room at Newport Hotel",
+      "imageAlt": "Standard Single Room room at Newport Hotel",
       "gallery": [
         "/images/rooms/single-1.webp",
         "/images/rooms/single-2.webp",

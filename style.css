@@ -79,7 +79,7 @@ main {
 }
 
 .container {
-    max-width: 1240px;
+    max-width: 1248px;
     margin: 0 auto;
     padding: 0 24px;
 }
@@ -171,7 +171,7 @@ textarea {
 }
 
 .top-bar-container {
-    max-width: 1240px;
+    max-width: 1248px;
     height: 100%;
     margin: 0 auto;
     padding: 0 24px;
@@ -243,7 +243,7 @@ textarea {
 }
 
 .header-container {
-    max-width: 1240px;
+    max-width: 1248px;
     height: 100%;
     margin: 0 auto;
     padding: 0 24px;
@@ -365,11 +365,12 @@ body.menu-locked {
     }
 
     .navigation {
-        position: fixed;
-        top: 114px;
+        position: absolute;
+        top: 100%;
         left: 0;
         right: 0;
-        bottom: 0;
+        height: calc(100vh - 96px);
+        height: calc(100dvh - 96px);
         background: #ffffff;
         flex-direction: column;
         align-items: flex-start;
@@ -413,7 +414,7 @@ body.menu-locked {
 @media (max-width: 600px) {
     .top-bar-container,
     .header-container {
-        max-width: 1240px;
+        max-width: 1248px;
         height: 100%;
         margin: 0 auto;
         padding: 0 16px;
@@ -428,7 +429,8 @@ body.menu-locked {
     }
 
     .navigation {
-        top: 106px;
+        height: calc(100vh - 100px);
+        height: calc(100dvh - 100px);
     }
 
     .phone-numbers .secondary-phone {
@@ -449,7 +451,7 @@ body.menu-locked {
 }
 
 .footer-container {
-    max-width: 1240px;
+    max-width: 1200px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: 1.2fr 1fr 1fr 1fr;
@@ -518,7 +520,7 @@ body.menu-locked {
 }
 
 .footer-bottom {
-    max-width: 1240px;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 20px 0;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
@@ -557,13 +559,13 @@ body.menu-locked {
 
 main.home-main {
     width: 100%;
-    max-width: 1240px;
+    max-width: 1248px;
     margin: 0 auto;
     padding: 130px 0px 60px;
 }
 
 .home-main > section {
-    max-width: 1240px;
+    max-width: 1200px;
     margin-left: auto;
     margin-right: auto;
 }
@@ -643,7 +645,8 @@ main.home-main {
     border: 1px solid var(--color-primary);
     color: #ffffff;
     font-family: inherit;
-    font-size: 13px;
+    font-size: 14px;
+    font-weight: 600;
     text-decoration: none;
     transition: background 0.25s, border-color 0.25s;
     border-radius: 4px;
@@ -916,7 +919,7 @@ main.rooms-page {
 }
 
 .rooms-container {
-    max-width: 1240px;
+    max-width: 1248px;
     margin: 0 auto;
     padding: 0 24px;
 }
@@ -1112,6 +1115,7 @@ main.rooms-page {
     padding: 11px 19px;
     font-family: inherit;
     font-size: 14px;
+    font-weight: 600;
     text-align: center;
     text-decoration: none;
     transition: background 0.2s, color 0.2s, border-color 0.2s;
@@ -1589,7 +1593,7 @@ main.rooms-page {
 }
 
 .about-container {
-    max-width: 1240px;
+    max-width: 1248px;
     margin: 0 auto;
     padding: 0 24px;
 }
@@ -1648,7 +1652,7 @@ main.rooms-page {
     justify-content: center;
     text-align: center;
     text-decoration: none;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 600;
     transition: background 0.25s ease, color 0.25s ease;
     border-radius: 4px;
@@ -1668,15 +1672,15 @@ main.rooms-page {
 }
 
 .about-button-outline {
-    border: 1px solid var(--color-primary-dark);
-    color: var(--color-primary-dark);
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
     background: transparent;
     border-radius: 4px;
 }
 
 .about-button-outline:hover {
     color: #ffffff;
-    background: var(--color-primary-dark);
+    background: var(--color-primary);
     border-radius: 4px;
 }
 
@@ -1811,7 +1815,7 @@ main.rooms-page {
 }
 
 .about-cta {
-    max-width: 1240px;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 35px 0;
     text-align: center;
@@ -2051,8 +2055,8 @@ main.rooms-page {
     color: var(--color-primary);
     padding: 10px 22px;
     font-family: inherit;
-    font-size: 13px;
-    font-weight: 500;
+    font-size: 14px;
+    font-weight: 600;
     border-radius: 4px;
     cursor: pointer;
     transition: all 0.2s ease;
@@ -2243,7 +2247,7 @@ main.rooms-page {
     color: #ffffff;
     font-family: inherit;
     font-size: 14px;
-    font-weight: 500;
+    font-weight: 600;
     border-radius: 4px;
     cursor: pointer;
     transition: background 0.2s;
@@ -2464,7 +2468,7 @@ main.rooms-page {
 
 .privacy-content,
 .rules-content {
-    max-width: 1240px;
+    max-width: 1248px;
     text-align: justify;
     margin: 0 auto;
     background: var(--color-bg-surface);
@@ -2550,7 +2554,7 @@ main.rooms-page {
 }
 
 .coffee-container {
-    max-width: 1240px;
+    max-width: 1248px;
     margin: 0 auto;
     padding: 0 24px;
 }
@@ -2746,14 +2750,27 @@ main.rooms-page {
 }
 
 .home-card:focus-visible,
+.booking-button:focus-visible,
 .hero-button:focus-visible,
-.hero-arrow:focus-visible,
-.hero-dot:focus-visible,
+.about-button:focus-visible,
+.about-button-outline:focus-visible,
+.btn-submit:focus-visible,
+.btn-toggle-more:focus-visible,
+.common-toggle:focus-visible,
 .room-details-button:focus-visible,
 .room-book-button:focus-visible {
     outline: 3px solid var(--color-focus);
-    outline-offset: 4px;
+    outline-offset: 3px;
     border-radius: 4px;
+}
+
+/* On photos and dark blocks the ring is white */
+.home-hero .hero-button:focus-visible,
+.hero-arrow:focus-visible,
+.hero-dot:focus-visible,
+.about-cta a:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -3165,7 +3182,7 @@ main.rooms-page {
 }
 
 .about-button-outline:hover {
-    background: var(--color-primary-dark);
+    background: var(--color-primary);
     color: #ffffff;
 }
 
@@ -3212,37 +3229,30 @@ main.rooms-page {
     color: rgba(255, 255, 255, 0.3);
 }
 
-.footer-hotels {
+.footer-partners {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 6px;
-    margin-top: 6px;
+    gap: 8px;
+    margin-top: 8px;
 }
 
-.footer-hotels-title {
-    color: #ffffff;
-    font-size: 13px;
-    font-weight: 600;
+.footer-partners h3 {
+    margin: 0;
 }
 
-.footer-column .footer-hotels a {
-    color: var(--color-accent-gold-light);
-    font-weight: 500;
-}
-
-.footer-hotel-soon {
-    color: #f1e2d1;
-    font-size: 13px;
+.footer-column a.footer-partner-placeholder {
+    cursor: default;
     opacity: 0.7;
 }
 
-.footer-hotel-soon small {
-    font-size: 11px;
+.footer-column a.footer-partner-placeholder:hover {
+    color: #f1e2d1;
+    text-decoration: none;
 }
 
 .footer-bottom .footer-developer a {
-    color: var(--color-accent-gold-light);
+    color: #ffffff;
 }
 
 .contact-note {
@@ -3331,9 +3341,7 @@ a[href^="tel:"]:not(.about-button):not(.about-text-link) {
 }
 
 .home-coffee {
-    max-width: 1240px;
-    margin: 0 auto;
-    padding: 70px 24px;
+    padding: 70px 0;
 }
 
 .coffee-hours {
@@ -3407,7 +3415,7 @@ a[href^="tel:"]:not(.about-button):not(.about-text-link) {
 
 @media (max-width: 600px) {
     .home-coffee {
-        padding: 50px 16px;
+        padding: 50px 0;
     }
 
     .coffee-hours {
@@ -3748,7 +3756,7 @@ body.menu-locked .header {
         background: var(--color-bg-surface);
         border: 1px solid var(--color-primary);
         border-radius: 4px;
-        color: var(--color-primary-hover);
+        color: var(--color-primary);
         font-family: inherit;
         font-size: 14px;
         font-weight: 600;
@@ -3757,5 +3765,55 @@ body.menu-locked .header {
 
     .rooms-common.open .common-toggle {
         margin-bottom: 18px;
+    }
+}
+
+/* Header phones: a call link on phones, a copy button elsewhere (layout.js) */
+.phone-copy[href] {
+    text-decoration: none;
+}
+
+.phone-copy.copied {
+    color: #2e7d4f;
+    text-decoration: none;
+}
+
+.gallery-card:focus-visible,
+.filter-btn:focus-visible,
+.phone-copy:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+}
+
+/* Current page in the menu */
+.navigation a.active:not(.mobile-booking-link) {
+    color: var(--color-text-heading);
+    font-weight: 700;
+}
+
+.navigation a.active:not(.mobile-booking-link)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--color-text-heading);
+}
+
+@media (max-width: 992px) {
+    .navigation a.active:not(.mobile-booking-link) {
+        padding-left: 14px;
+        background: var(--color-accent-soft);
+    }
+
+    .navigation a.active:not(.mobile-booking-link)::after {
+        top: 0;
+        right: auto;
+        width: 4px;
+        height: auto;
+        border-radius: 0;
+        background: var(--color-primary);
     }
 }

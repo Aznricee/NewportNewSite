@@ -8,28 +8,28 @@
       "initialVisible": 6,
       "items": [
         {
-          "title": "Single Standard",
+          "title": "Standard Single Room",
           "preview": "/images/rooms/single-1-sm.webp",
           "full": "/images/rooms/single-1.webp",
-          "alt": "Single Standard"
+          "alt": "Standard Single Room"
         },
         {
-          "title": "Single Standard",
+          "title": "Standard Single Room",
           "preview": "/images/rooms/single-2-sm.webp",
           "full": "/images/rooms/single-2.webp",
-          "alt": "Single Standard"
+          "alt": "Standard Single Room"
         },
         {
-          "title": "Single Standard",
+          "title": "Standard Single Room",
           "preview": "/images/rooms/single-3-sm.webp",
           "full": "/images/rooms/single-3.webp",
-          "alt": "Single Standard"
+          "alt": "Standard Single Room"
         },
         {
-          "title": "Single Standard",
+          "title": "Standard Single Room",
           "preview": "/images/rooms/single-4-sm.webp",
           "full": "/images/rooms/single-4.webp",
-          "alt": "Single Standard"
+          "alt": "Standard Single Room"
         },
         {
           "title": "Small Double Room",

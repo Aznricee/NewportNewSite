@@ -48,7 +48,7 @@ function createCoffeeCard(item, currency) {
     const price = document.createElement('span');
     price.className = 'menu-card-price';
     price.textContent = hasCoffeePrice(item.price)
-        ? `${new Intl.NumberFormat('uk-UA').format(Number(item.price))} ${currency}`
+        ? `${new Intl.NumberFormat(COFFEE_LANG === 'en' ? 'en-US' : 'uk-UA').format(Number(item.price))} ${currency}`
         : COFFEE_LABELS.priceOnRequest;
 
     const badge = document.createElement('span');

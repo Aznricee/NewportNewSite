@@ -26,14 +26,14 @@ const BOOKING_LABELS = {
     en: {
         currency: 'UAH',
         priceOnRequest: 'Please ask the reception',
-        success: 'Your request has been sent! The duty manager will contact you to confirm the booking.',
+        success: 'Your request has been sent! The reception will contact you to confirm the booking.',
         tooFast: 'Please check the form and try again.',
         invalidDates: 'The check-out date must be later than the check-in date.',
         nameTooShort: 'Please enter at least 2 characters.',
-        failure: 'The request could not be sent online. Please call the reception at +38 095 467 69 59.',
+        failure: 'The request could not be sent online. Please call the reception at +38 095 467 69 59.',
         sending: 'Sending...',
         submit: 'Send booking request',
-        capacity: (max) => `This category accommodates up to ${max} ${max === 1 ? 'guest' : 'guests'}. The manager will suggest a suitable option.`,
+        capacity: (max) => `This category accommodates up to ${max} ${max === 1 ? 'guest' : 'guests'}. The reception will suggest a suitable option.`,
         nights(count) {
             return count === 1 ? '1 night' : `${count} nights`;
         }
@@ -104,8 +104,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const lastNameInput = document.getElementById('guest-last-name');
 
     function validateName(input) {
-        const value = input.value.trim();
-        input.setCustomValidity(value.length > 0 && value.length < 2 ? BOOKING_LABELS.nameTooShort : '');
+        input.setCustomValidity(input.value.trim().length < 2 ? BOOKING_LABELS.nameTooShort : '');
     }
 
     [firstNameInput, lastNameInput].forEach(input => {
@@ -164,7 +163,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             : null;
 
         totalEl.textContent = nightly
-            ? `${new Intl.NumberFormat('uk-UA').format(nightly * nights)} ${BOOKING_LABELS.currency}`
+            ? `${new Intl.NumberFormat(BOOKING_LANG === 'en' ? 'en-US' : 'uk-UA').format(nightly * nights)} ${BOOKING_LABELS.currency}`
             : BOOKING_LABELS.priceOnRequest;
 
         summary.classList.add('visible');
@@ -212,6 +211,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         if (countNights(checkinInput.value, checkoutInput.value) <= 0) {
             setStatus(statusBox, 'error', BOOKING_LABELS.invalidDates);
+            checkoutInput.focus();
             return;
         }
 

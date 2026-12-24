@@ -1,7 +1,7 @@
 // Date and guest picker with room totals on the home page (UA and EN), no libraries.
 // Rooms and prices come from rooms.json, so a price change there updates this block too.
 // Only rooms that fit the chosen number of guests are listed. The total is price × nights;
-// for 3–4 guests family rooms use priceExtended, the same as on the booking page. With empty
+// for 3–4 guests rooms with priceExtended use that price, the same as on the booking page. With empty
 // or wrong dates the cards show the price per night. Each button opens the booking form with
 // everything filled in: /booking?room=…&guests=…&checkin=yyyy-mm-dd&checkout=yyyy-mm-dd.
 // Availability is not checked here. The price change warning (notice.json) is added by
@@ -10,13 +10,13 @@
     const isEnglish = document.documentElement.lang === 'en';
     const prefix = isEnglish ? '/en' : '';
     const labels = isEnglish ? {
-        locale: 'uk-UA',
+        locale: 'en-US',
         currency: 'UAH',
         perNight: '/ night',
-        book: 'Book',
+        book: 'Book now',
         bookRoom: name => `Book: ${name}`,
         pickDates: 'Choose check-in and check-out dates to see the total for your stay.',
-        summary: nights => `Total for ${nights === 1 ? '1 night' : `${nights} nights`}, tourist tax not included. The front desk confirms availability.`,
+        summary: nights => `Total for ${nights === 1 ? '1 night' : `${nights} nights`}, tourist tax not included. The reception will confirm availability.`,
         failure: 'Could not load the prices.',
         openForm: 'Open the booking form'
     } : {

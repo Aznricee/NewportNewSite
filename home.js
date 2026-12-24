@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function restart() {
         clearInterval(timer);
-        if (!reduceMotion) {
+        if (!reduceMotion && !document.hidden) {
             timer = setInterval(() => showSlide(currentSlide + 1), 6000);
         }
     }
@@ -42,6 +42,9 @@ document.addEventListener('DOMContentLoaded', () => {
             restart();
         });
     });
+
+    // The carousel stops while the browser tab is in the background
+    document.addEventListener('visibilitychange', restart);
 
     showSlide(0);
     restart();

@@ -13,8 +13,8 @@ const ROOMS_LABELS = {
         book: 'Забронювати',
         priceOnRequest: 'Уточнюйте ціну',
         from: 'від',
-        standardGuests: '1–2 гостя',
-        extendedGuests: '3–4 гостя',
+        standardGuests: '1–2 гості',
+        extendedGuests: '3–4 гості',
         photo: 'фото',
         prevPhoto: 'Попереднє фото',
         nextPhoto: 'Наступне фото',
@@ -31,7 +31,7 @@ const ROOMS_LABELS = {
         category: 'CATEGORY',
         inRoom: 'In the room:',
         details: 'Details',
-        book: 'Book',
+        book: 'Book now',
         priceOnRequest: 'Price on request',
         from: 'from',
         standardGuests: '1–2 guests',
@@ -47,7 +47,7 @@ const ROOMS_LABELS = {
 }[ROOMS_LANG];
 
 function formatRoomPrice(value, currency) {
-    return `${new Intl.NumberFormat('uk-UA').format(Number(value))} ${currency}`;
+    return `${new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-US' : 'uk-UA').format(Number(value))} ${currency}`;
 }
 
 function hasPrice(value) {
