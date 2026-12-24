@@ -83,8 +83,11 @@ function setStatus(box, type, message) {
     box.textContent = message || '';
 }
 
+// The home page (stay.js) opens this form as /booking?room=…&guests=…&checkin=yyyy-mm-dd&checkout=yyyy-mm-dd.
+// Unknown rooms, wrong or past dates are ignored. Prices load last, so the form works without waiting for them.
 document.addEventListener('DOMContentLoaded', async () => {
     const pageLoadedAt = Date.now();
+    window.siteNoticeReady.then(() => document.querySelector('main').removeAttribute('data-loading'));
     const form = document.getElementById('booking-form');
     const statusBox = document.getElementById('form-status-box');
     const submitBtn = document.getElementById('submit-btn');
@@ -109,16 +112,28 @@ document.addEventListener('DOMContentLoaded', async () => {
         input.addEventListener('input', () => validateName(input));
     });
 
-    const roomParam = new URLSearchParams(window.location.search).get('room');
+    const params = new URLSearchParams(window.location.search);
+    const roomParam = params.get('room');
     if (roomParam && Array.from(roomSelect.options).some(option => option.value === roomParam)) {
         roomSelect.value = roomParam;
+    }
+    const guestsParam = params.get('guests');
+    if (Array.from(guestsSelect.options).some(option => option.value === guestsParam)) {
+        guestsSelect.value = guestsParam;
     }
 
     const today = toLocalDateString(new Date());
     checkinInput.min = today;
     checkoutInput.min = today;
 
-    const pricing = await loadRoomPricing();
+    checkinInput.value = params.get('checkin') || '';
+    checkoutInput.value = params.get('checkout') || '';
+    if (checkinInput.value < today || !(countNights(checkinInput.value, checkoutInput.value) > 0)) {
+        checkinInput.value = '';
+        checkoutInput.value = '';
+    }
+
+    let pricing = {};
 
     function updateEstimate() {
         const room = pricing[roomSelect.value];
@@ -171,7 +186,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         element.addEventListener('change', updateEstimate);
     });
 
-    updateEstimate();
+    checkinInput.dispatchEvent(new Event('change'));
 
     form.addEventListener('submit', async (event) => {
         event.preventDefault();
@@ -247,4 +262,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             statusBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
     });
+
+    pricing = await loadRoomPricing();
+    updateEstimate();
 });

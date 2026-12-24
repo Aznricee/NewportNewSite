@@ -210,6 +210,8 @@ async function loadGallery() {
     } catch (error) {
         console.error(error);
         container.textContent = GALLERY_LABELS.loadError;
+    } finally {
+        document.querySelector('main').removeAttribute('data-loading');
     }
 }
 

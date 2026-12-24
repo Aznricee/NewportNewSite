@@ -1,6 +1,8 @@
 // Price / service notice shown above the rooms list and on the booking page.
 // Content lives in /notice.json. An empty text hides the banner; an empty
 // bookingWarning (or no "from" date) hides the warning under the booking estimate.
+// window.siteNoticeReady resolves when the notice is in place or after 1.5 s, so pages
+// can show their content once instead of moving it down when the banner arrives.
 (function () {
     const lang = document.documentElement.lang === 'en' ? 'en' : 'uk';
 
@@ -63,9 +65,8 @@
         }
     }
 
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', init);
-    } else {
-        init();
-    }
+    window.siteNoticeReady = Promise.race([
+        init(),
+        new Promise(resolve => setTimeout(resolve, 1500))
+    ]);
 })();

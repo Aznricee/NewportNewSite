@@ -165,12 +165,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     function renderPrices(room, currency) {
         const specPrice = document.getElementById('spec-price');
         const sidebarPrice = document.getElementById('sidebar-price-val');
+        const barPrice = document.getElementById('bar-price-val');
         const variantsEl = document.getElementById('spec-price-variants');
         const sidebarVariantsEl = document.getElementById('sidebar-price-variants');
 
         if (!hasPrice(room.price)) {
             specPrice.textContent = labels.priceOnRequest;
             sidebarPrice.textContent = labels.priceOnRequest;
+            barPrice.textContent = labels.priceOnRequest;
+            barPrice.parentElement.querySelector('span').hidden = true;
             return;
         }
 
@@ -181,6 +184,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         specPrice.textContent = mainText;
         sidebarPrice.textContent = mainText;
+        barPrice.textContent = mainText;
 
         if (extended) {
             const variantsText =
@@ -276,20 +280,30 @@ document.addEventListener('DOMContentLoaded', async () => {
         document.head.appendChild(script);
     }
 
-    function renderRoomDetails(room, data) {
+    // The bar at the bottom of the phone screen is visible while the booking card is still below the screen
+    function setupBookingBar() {
+        const bar = document.getElementById('mobile-booking-bar');
+        new IntersectionObserver(([entry]) => {
+            bar.classList.toggle('visible', !entry.isIntersecting && entry.boundingClientRect.top > 0);
+        }).observe(document.querySelector('.details-booking-card'));
+    }
+
+    function renderRoomDetails(room, data, position) {
         const currency = data.currency || labels.currency;
 
         document.title = `${room.name} — ${labels.titleSuffix}`;
         updateSeoLinks(room);
         document.getElementById('room-category-badge').textContent =
-            `${String(room.number || '').padStart(2, '0')} / ${labels.categoryBadge}`;
+            `${String(position).padStart(2, '0')} / ${labels.categoryBadge}`;
         document.getElementById('room-title').textContent = room.name || '';
         document.getElementById('room-short-desc').textContent = room.description || '';
         document.getElementById('room-full-description').textContent = room.fullDescription || room.description || '';
         document.getElementById('spec-capacity').textContent = room.capacity || labels.defaultCapacity;
         document.getElementById('spec-area').textContent = room.area ? `${room.area} ${labels.areaUnit}` : labels.areaUnknown;
         document.getElementById('spec-bed').textContent = room.bedType || labels.defaultBed;
-        document.getElementById('book-room-btn').href = `${DETAILS_CONFIG.bookingPath}?room=${encodeURIComponent(room.id)}`;
+        ['book-room-btn', 'bar-book-btn'].forEach(id => {
+            document.getElementById(id).href = `${DETAILS_CONFIG.bookingPath}?room=${encodeURIComponent(room.id)}`;
+        });
 
         renderPrices(room, currency);
 
@@ -331,6 +345,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const categoryId = new URLSearchParams(window.location.search).get('category');
 
     if (!categoryId) {
+        document.querySelector('main').removeAttribute('data-loading');
         showError();
         return;
     }
@@ -343,18 +358,22 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
 
         const data = await response.json();
-        const room = (data.rooms || []).find(item => item.id === categoryId && item.visible !== false);
+        const visibleRooms = (data.rooms || []).filter(item => item.visible !== false);
+        const room = visibleRooms.find(item => item.id === categoryId);
 
         if (!room) {
             showError();
             return;
         }
 
-        renderRoomDetails(room, data);
+        renderRoomDetails(room, data, visibleRooms.indexOf(room) + 1);
         loadingEl.style.display = 'none';
         contentEl.style.display = 'block';
+        setupBookingBar();
     } catch (error) {
         console.error(error);
         showError();
+    } finally {
+        document.querySelector('main').removeAttribute('data-loading');
     }
 });

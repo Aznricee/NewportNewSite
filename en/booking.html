@@ -33,7 +33,7 @@
 <body>
     <site-header></site-header>
 
-    <main class="booking-page">
+    <main class="booking-page" data-loading>
         <div class="container">
             <header class="page-header">
                 <span class="page-eyebrow">ONLINE BOOKING</span>
@@ -43,7 +43,7 @@
 
             <div class="site-notice" data-site-notice role="note" hidden></div>
 
-            <div class="booking-container-card">
+            <div class="booking-container-card" data-pending>
                 <div id="form-status-box" class="form-status" role="status" aria-live="polite"></div>
 
                 <form id="booking-form" novalidate>
@@ -84,7 +84,6 @@
                                 <option value="single">Single Standard</option>
                                 <option value="double-small">Small Double Room</option>
                                 <option value="double">Standard Double Room</option>
-                                <option value="double-plus">Superior Double Room</option>
                                 <option value="apartments">Standard Apartments</option>
                                 <option value="family">Standard Family Room</option>
                                 <option value="family-semi-lux">Family Junior Suite</option>

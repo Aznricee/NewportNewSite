@@ -17,7 +17,7 @@
     <meta property="og:locale" content="uk_UA">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:title" content="Номери — Newport Hotel">
-    <meta property="og:description" content="Вісім категорій номерів, повна комплектація та актуальні ціни готелю Newport.">
+    <meta property="og:description" content="Сім категорій номерів, повна комплектація та актуальні ціни готелю Newport.">
     <meta property="og:url" content="https://newporthotel.dp.ua/rooms">
     <meta property="og:image" content="https://newporthotel.dp.ua/images/rooms/double-1.webp">
     <link rel="icon" href="/favicon.ico" sizes="any">
@@ -33,7 +33,7 @@
 <body>
     <site-header></site-header>
 
-    <main class="rooms-page">
+    <main class="rooms-page" data-loading>
         <div class="rooms-container">
             <header class="page-header">
                 <span class="page-eyebrow">NEWPORT HOTEL · ДНІПРО</span>
@@ -42,19 +42,20 @@
 
             <div class="site-notice" data-site-notice role="note" hidden></div>
 
-            <section class="rooms-common" aria-labelledby="common-title">
+            <section class="rooms-common" data-pending aria-labelledby="common-title">
                 <h2 class="section-title" id="common-title">Стандартна комплектація номерів</h2>
+                <button class="common-toggle" id="common-toggle" type="button" aria-expanded="false">Показати перелік</button>
                 <p class="content-text" id="common-description"></p>
                 <ul class="room-features" id="common-features"></ul>
                 <p class="rooms-common-note" id="common-note"></p>
                 <p class="rooms-add-note" id="add-note"></p>
             </section>
 
-            <section class="rooms-list" id="rooms-list" aria-label="Категорії номерів">
+            <section class="rooms-list" data-pending id="rooms-list" aria-label="Категорії номерів">
                 <p>Завантаження номерів...</p>
             </section>
 
-            <div class="rooms-note">
+            <div class="rooms-note" data-pending>
                 <p id="rooms-bottom-note"></p>
                 <a href="/contacts" id="contacts-link">Контакти готелю ↗</a>
             </div>

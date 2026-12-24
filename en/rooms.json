@@ -22,7 +22,6 @@
   "rooms": [
     {
       "id": "single",
-      "number": "01",
       "name": "Single Standard",
       "description": "A compact, well-planned room for solo travellers and business trips.",
       "fullDescription": "A cozy 12 m² single room with an ergonomic layout.\nIt combines a sleeping area with an orthopaedic mattress, a proper workspace and a private bathroom with a shower.\nHypoallergenic Belgian carpet and stripe-satin bed linen create a homely feel.",
@@ -66,7 +65,6 @@
     },
     {
       "id": "double-small",
-      "number": "02",
       "name": "Small Double Room",
       "description": "A cozy double room with one bed for a couple or a guest who likes extra space.",
       "fullDescription": "A 14 m² room with a double bed and everything you need for a short trip for two.\nThe well-thought-out layout leaves room for your belongings, while the workspace and fast internet are perfect for business.",
@@ -112,7 +110,6 @@
     },
     {
       "id": "double",
-      "number": "03",
       "name": "Standard Double Room",
       "description": "A spacious double room with a wide bed, an armchair and a work area.",
       "fullDescription": "A 22 m² room with a 1400×2000 mm double bed, an armchair and a full workspace.\nScandinavian interior, hypoallergenic flooring and premium textiles make your stay calm and comfortable.",
@@ -161,7 +158,6 @@
     },
     {
       "id": "double-plus",
-      "number": "04",
       "name": "Superior Double Room",
       "description": "An upgraded double room with an extended lounge area for guests who value more space.",
       "fullDescription": "A double room of enhanced comfort with a wide double bed, a lounge area and a workspace.\nSuitable both for business trips and for a getaway for two in the centre of Dnipro.",
@@ -195,11 +191,10 @@
         "/images/rooms/double-plus-3.webp",
         "/images/rooms/double-plus-4.webp"
       ],
-      "visible": true
+      "visible": false
     },
     {
       "id": "apartments",
-      "number": "05",
       "name": "Standard Apartments",
       "description": "Spacious 30 m² apartments with a bar counter for a longer stay for two.",
       "fullDescription": "30 m² apartments with a wide 1600×2000 mm bed, a bar counter with two stools, an armchair and a work area.\nThe space easily combines rest, work and informal meetings, which makes it especially convenient for longer trips.",
@@ -248,7 +243,6 @@
     },
     {
       "id": "family",
-      "number": "06",
       "name": "Standard Family Room",
       "description": "A family room for 4 guests with a double bed and a bunk bed.",
       "fullDescription": "A 25 m² room for a family or a small group of up to 4 people.\nA 1600×2000 mm double bed for adults and a bunk bed for children or friends, plus an armchair and a work area, let everyone settle in comfortably.",
@@ -295,7 +289,6 @@
     },
     {
       "id": "family-semi-lux",
-      "number": "07",
       "name": "Family Junior Suite",
       "description": "A spacious 30 m² family room with a sofa, a double bed and a bunk bed.",
       "fullDescription": "A 30 m² junior suite for a family or a group of up to 4 people.\nBesides a 1600×2000 mm double bed and a bunk bed, the room has a sofa, an armchair and coffee tables, so every guest gets their own corner to relax.",
@@ -342,7 +335,6 @@
     },
     {
       "id": "lux",
-      "number": "08",
       "name": "Family Suite",
       "description": "A 30 m² suite with a double bed, a sofa bed and a bar counter.",
       "fullDescription": "The most spacious category of the hotel for a family or a group of up to 4 people.\nA 1600×2000 mm double bed, a double sofa bed, a bar counter with two stools and an armchair create a complete space for living, working and relaxing.",

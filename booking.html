@@ -33,7 +33,7 @@
 <body>
     <site-header></site-header>
 
-    <main class="booking-page">
+    <main class="booking-page" data-loading>
         <div class="container">
             <header class="page-header">
                 <span class="page-eyebrow">БРОНЮВАННЯ ОНЛАЙН</span>
@@ -43,7 +43,7 @@
 
             <div class="site-notice" data-site-notice role="note" hidden></div>
 
-            <div class="booking-container-card">
+            <div class="booking-container-card" data-pending>
                 <div id="form-status-box" class="form-status" role="status" aria-live="polite"></div>
 
                 <form id="booking-form" novalidate>
@@ -84,7 +84,6 @@
                                 <option value="single">Стандарт одномісний</option>
                                 <option value="double-small">Невеликий двомісний з одним ліжком</option>
                                 <option value="double">Стандартний двомісний з одним ліжком</option>
-                                <option value="double-plus">Двомісний покращений</option>
                                 <option value="apartments">Стандартні апартаменти</option>
                                 <option value="family">Стандартний сімейний</option>
                                 <option value="family-semi-lux">Сімейний напівлюкс</option>

@@ -5,6 +5,8 @@ const ROOMS_LABELS = {
     uk: {
         loadError: 'Не вдалося завантажити інформацію про номери. Спробуйте оновити сторінку або зателефонуйте до готелю.',
         empty: 'Наразі категорії номерів не опубліковані.',
+        showCommon: 'Показати перелік',
+        hideCommon: 'Згорнути перелік',
         category: 'КАТЕГОРІЯ',
         inRoom: 'У номері:',
         details: 'Детальніше',
@@ -24,6 +26,8 @@ const ROOMS_LABELS = {
     en: {
         loadError: 'Room information could not be loaded. Please refresh the page or call the hotel.',
         empty: 'Room categories are not published yet.',
+        showCommon: 'Show the list',
+        hideCommon: 'Hide the list',
         category: 'CATEGORY',
         inRoom: 'In the room:',
         details: 'Details',
@@ -151,7 +155,8 @@ function createPriceBlock(room, data) {
     return fragment;
 }
 
-function createRoomCard(room, data) {
+// position is the place among the visible rooms, so hiding a category never leaves a gap in the numbers
+function createRoomCard(room, data, position) {
     const article = document.createElement('article');
     article.className = 'room-card';
 
@@ -166,7 +171,7 @@ function createRoomCard(room, data) {
 
     const category = document.createElement('span');
     category.className = 'room-category';
-    category.textContent = `${String(room.number || '').padStart(2, '0')} / ${ROOMS_LABELS.category}`;
+    category.textContent = `${String(position).padStart(2, '0')} / ${ROOMS_LABELS.category}`;
 
     const title = document.createElement('h2');
     const titleLink = document.createElement('a');
@@ -223,6 +228,7 @@ async function loadRoomsPage() {
         }
 
         const data = await response.json();
+        await window.siteNoticeReady;
 
         setText('rooms-title', data.title || ROOMS_LABELS.fallbackTitle);
         setText('common-title', data.commonTitle || '');
@@ -248,11 +254,27 @@ async function loadRoomsPage() {
             return;
         }
 
-        visibleRooms.forEach(room => list.appendChild(createRoomCard(room, data)));
+        visibleRooms.forEach((room, index) => list.appendChild(createRoomCard(room, data, index + 1)));
     } catch (error) {
         console.error(error);
         list.textContent = ROOMS_LABELS.loadError;
+    } finally {
+        document.querySelector('main').removeAttribute('data-loading');
     }
 }
 
-document.addEventListener('DOMContentLoaded', loadRoomsPage);
+// On phones the shared amenities are folded so the first room is closer to the top.
+// The button is hidden on wider screens, where the list is always visible (see style.css).
+function setupCommonToggle() {
+    const button = document.getElementById('common-toggle');
+    button.addEventListener('click', () => {
+        const open = button.closest('.rooms-common').classList.toggle('open');
+        button.setAttribute('aria-expanded', String(open));
+        button.textContent = open ? ROOMS_LABELS.hideCommon : ROOMS_LABELS.showCommon;
+    });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    setupCommonToggle();
+    loadRoomsPage();
+});

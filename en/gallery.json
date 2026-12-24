@@ -311,13 +311,13 @@
       "items": [
         {
           "title": "Newport Hotel facade",
-          "preview": "/images/hotel/facade-sm.webp",
+          "preview": "/images/hotel/facade.webp",
           "full": "/images/hotel/facade.webp",
           "alt": "Newport Hotel facade"
         },
         {
           "title": "Lounge area with fireplace",
-          "preview": "/images/hotel/lobby-sm.webp",
+          "preview": "/images/hotel/lobby.webp",
           "full": "/images/hotel/lobby.webp",
           "alt": "Lounge area with fireplace"
         },
@@ -371,7 +371,7 @@
         },
         {
           "title": "Scandinavian interior",
-          "preview": "/images/hotel/interior-2-sm.webp",
+          "preview": "/images/hotel/interior-2.webp",
           "full": "/images/hotel/interior-2.webp",
           "alt": "Scandinavian interior"
         },

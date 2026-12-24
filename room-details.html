@@ -27,7 +27,7 @@
 <body>
     <site-header></site-header>
 
-    <main class="room-details-page">
+    <main class="room-details-page" data-loading>
         <div class="container">
             <nav class="details-breadcrumbs">
                 <a href="/rooms">← Усі номери</a>
@@ -111,6 +111,11 @@
             </article>
         </div>
     </main>
+
+    <div class="mobile-booking-bar" id="mobile-booking-bar">
+        <p><strong id="bar-price-val"></strong> <span>/ доба</span></p>
+        <a href="/booking" id="bar-book-btn" class="room-book-button">Забронювати</a>
+    </div>
 
     <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
         <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Закрити">&times;</button>

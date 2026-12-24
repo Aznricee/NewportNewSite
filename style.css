@@ -14,6 +14,16 @@
   font-display: swap;
 }
 
+/* Arial scaled to Montserrat's proportions: text does not reflow when Montserrat finishes loading */
+@font-face {
+  font-family: "Montserrat Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 112.83%;
+  ascent-override: 85.79%;
+  descent-override: 22.25%;
+  line-gap-override: 0%;
+}
+
 :root {
     --color-text-main: #2e2a26;
     --color-text-heading: #3a2414;
@@ -40,7 +50,7 @@
     --color-border: #ebdccb;
     --color-border-light: #f7ece0;
     --color-focus: #b85a0c;
-    --font-main: "Montserrat", sans-serif;
+    --font-main: "Montserrat", "Montserrat Fallback", sans-serif;
 }
 
 *,
@@ -972,7 +982,7 @@ main.rooms-page {
 .rooms-common .rooms-add-note {
     margin: 0;
     font-size: 13px;
-    color: var(--color-primary);
+    color: var(--color-primary-hover);
     font-weight: 500;
 }
 
@@ -1153,7 +1163,7 @@ main.rooms-page {
 
 .rooms-note a {
     flex-shrink: 0;
-    color: var(--color-primary);
+    color: var(--color-primary-hover);
     font-size: 14px;
     text-decoration: none;
 }
@@ -3241,7 +3251,7 @@ main.rooms-page {
 }
 
 .notice-link {
-    color: var(--color-primary);
+    color: var(--color-primary-hover);
     font-weight: 600;
     text-decoration: none;
 }
@@ -3474,4 +3484,278 @@ li,
 /* Room description: line breaks from rooms.json ("\n") start a new line */
 #room-full-description {
     white-space: pre-line;
+}
+
+/* Pages filled from JSON: while <main> has data-loading, blocks marked data-pending are
+   invisible and the footer stays below the first screen, so nothing jumps when the data
+   arrives. The page script removes data-loading; after 4 s the blocks show up regardless. */
+main[data-loading] {
+    min-height: 100vh;
+}
+
+main[data-loading] [data-pending] {
+    visibility: hidden;
+    animation: pending-fallback 0s 4s forwards;
+}
+
+@keyframes pending-fallback {
+    to { visibility: visible; }
+}
+
+/* Home page: dates, guests and room totals (stay.js). The empty list keeps the height of six cards,
+   so the sections below do not move when the prices load. */
+.home-main .home-intro {
+    padding-bottom: 36px;
+}
+
+.home-stay {
+    padding-bottom: 60px;
+}
+
+.stay-dates {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.stay-dates .field-input,
+.stay-dates .field-select {
+    min-width: 0;
+    min-height: 46px;
+}
+
+.stay-summary {
+    min-height: 24px;
+    margin: 16px 0 20px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.home-stay .booking-period-warning {
+    max-width: 680px;
+    margin: 0 auto 20px;
+}
+
+.stay-rooms {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.stay-rooms:empty {
+    min-height: 336px;
+}
+
+.stay-room {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 1fr auto;
+    gap: 6px 12px;
+    align-items: center;
+    min-height: 160px;
+    padding: 20px;
+    background: var(--color-bg-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+}
+
+.stay-room-name,
+.stay-room-capacity,
+.stay-room-price {
+    margin: 0;
+}
+
+.stay-room-name {
+    grid-column: 1 / -1;
+    align-self: start;
+    color: var(--color-text-heading);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.stay-room-capacity {
+    grid-column: 1 / -1;
+    color: var(--color-text-subtle);
+    font-size: 14px;
+}
+
+.stay-room-price {
+    color: var(--color-text-heading);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.stay-room-price span {
+    color: var(--color-text-subtle);
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.stay-error {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .stay-rooms {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .stay-rooms:empty {
+        min-height: 512px;
+    }
+}
+
+@media (max-width: 600px) {
+    .stay-dates {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .stay-guests {
+        grid-column: 1 / -1;
+    }
+
+    .stay-rooms {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .stay-rooms:empty {
+        min-height: 842px;
+    }
+
+    .stay-room {
+        min-height: 132px;
+        padding: 14px 16px;
+    }
+}
+
+/* Compact header: the top bar slides off the screen, see initCompactHeader in layout.js */
+.header {
+    transition: transform 0.25s ease;
+}
+
+.header.header-compact {
+    transform: translateY(-32px);
+}
+
+.header.header-compact:has(.top-bar :focus-visible) {
+    transform: none;
+}
+
+body.menu-locked .header {
+    transition: none;
+}
+
+/* Cards waiting to appear on scroll, see the end of layout.js */
+.reveal-pending {
+    opacity: 0;
+}
+
+@media print {
+    .reveal-pending {
+        opacity: 1;
+    }
+}
+
+/* Booking bar at the bottom of the room page, only where the booking card is below the text */
+.mobile-booking-bar {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .mobile-booking-bar {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 900;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 10px 16px;
+        background: var(--color-bg-surface);
+        border-top: 1px solid var(--color-border);
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.08);
+        visibility: hidden;
+        transform: translateY(100%);
+        transition: transform 0.3s ease, visibility 0.3s;
+    }
+
+    .mobile-booking-bar.visible {
+        visibility: visible;
+        transform: none;
+    }
+
+    .mobile-booking-bar p {
+        margin: 0;
+        flex-shrink: 0;
+        white-space: nowrap;
+        color: var(--color-text-subtle);
+        font-size: 14px;
+    }
+
+    .mobile-booking-bar strong {
+        color: var(--color-text-heading);
+        font-size: 20px;
+        font-weight: 600;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .header,
+    .mobile-booking-bar {
+        transition: none;
+    }
+}
+
+/* Very narrow phones: without the email the EN link fits on the screen */
+@media (max-width: 340px) {
+    .phone-numbers a[href^="mailto:"] {
+        display: none;
+    }
+}
+
+/* Rooms page: on phones the shared amenities are folded, see setupCommonToggle in rooms.js */
+.common-toggle {
+    display: none;
+}
+
+@media (max-width: 700px) {
+    .rooms-common {
+        margin-bottom: 28px;
+    }
+
+    .rooms-common:not(.open) > :not(h2, .common-toggle) {
+        display: none;
+    }
+
+    .common-toggle {
+        display: block;
+        width: 100%;
+        min-height: 44px;
+        padding: 10px 16px;
+        background: var(--color-bg-surface);
+        border: 1px solid var(--color-primary);
+        border-radius: 4px;
+        color: var(--color-primary-hover);
+        font-family: inherit;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .rooms-common.open .common-toggle {
+        margin-bottom: 18px;
+    }
 }

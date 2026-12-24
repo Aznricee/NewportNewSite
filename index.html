@@ -28,6 +28,8 @@
     <script src="/layout.js" defer></script>
     <script src="/home.js" defer></script>
     <script src="/coffee.js" defer></script>
+    <script src="/stay.js" defer></script>
+    <script src="/notice.js" defer></script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,6 +50,20 @@
   "priceRange": "1249–1599 UAH",
   "currenciesAccepted": "UAH",
   "paymentAccepted": "Cash, Credit Card, Bank Transfer",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "07:00",
+    "closes": "23:59"
+  },
   "checkinTime": "14:00",
   "checkoutTime": "12:00",
   "numberOfRooms": 8,
@@ -160,6 +176,31 @@
             <h2 class="section-title">Відпочивайте, працюйте, мандруйте</h2>
             <p class="content-text">Newport — затишний готель у центральній частині Дніпра, орієнтований насамперед на ділових мандрівників.</p>
             <p class="content-text">Комфортні номери, чуйний персонал та розумна цінова політика допоможуть вам добре відпочити після насиченого дня в місті.</p>
+        </section>
+
+        <!-- Дати, гості й вартість номерів -->
+        <section class="home-stay" aria-label="Вартість проживання за датами">
+            <div class="stay-dates">
+                <div>
+                    <label class="field-label" for="checkin-date">Дата заїзду</label>
+                    <input class="field-input" type="date" id="checkin-date">
+                </div>
+                <div>
+                    <label class="field-label" for="checkout-date">Дата виїзду</label>
+                    <input class="field-input" type="date" id="checkout-date">
+                </div>
+                <div class="stay-guests">
+                    <label class="field-label" for="guests-count">Кількість гостей</label>
+                    <select class="field-select" id="guests-count">
+                        <option value="1">1 гість</option>
+                        <option value="2" selected>2 гості</option>
+                        <option value="3">3 гості</option>
+                        <option value="4">4 гості</option>
+                    </select>
+                </div>
+            </div>
+            <p class="stay-summary" id="price-summary-container" role="status"></p>
+            <ul class="stay-rooms" id="stay-rooms"></ul>
         </section>
 
         <section class="home-discover">

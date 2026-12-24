@@ -193,22 +193,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://newporthotel.dp.ua/room-details?category=double-plus</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://newporthotel.dp.ua/room-details?category=double-plus"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://newporthotel.dp.ua/en/room-details?category=double-plus"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://newporthotel.dp.ua/room-details?category=double-plus"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://newporthotel.dp.ua/en/room-details?category=double-plus</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://newporthotel.dp.ua/room-details?category=double-plus"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://newporthotel.dp.ua/en/room-details?category=double-plus"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://newporthotel.dp.ua/room-details?category=double-plus"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://newporthotel.dp.ua/room-details?category=apartments</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://newporthotel.dp.ua/room-details?category=apartments"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://newporthotel.dp.ua/en/room-details?category=apartments"/>
