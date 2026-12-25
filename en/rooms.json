@@ -44,7 +44,7 @@
         "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
         "Textiles & toiletries: towel set (3 per guest), liquid soap and shampoo-gel dispensers, disposable slippers"
       ],
-      "price": 1249,
+      "price": 1449,
       "priceExtended": null,
       "image": "/images/rooms/single-1.webp",
       "imageAlt": "Standard Single Room room at Newport Hotel",
@@ -87,7 +87,7 @@
         "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
         "Textiles & toiletries: towel set (3 per guest), liquid soap and shampoo-gel dispensers, disposable slippers"
       ],
-      "price": 1299,
+      "price": 1499,
       "priceExtended": null,
       "image": "/images/rooms/double-small-1.webp",
       "imageAlt": "Small Double Room at Newport Hotel",
@@ -133,7 +133,7 @@
         "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
         "Textiles & toiletries: towel set (3 per guest), liquid soap and shampoo-gel dispensers, disposable slippers"
       ],
-      "price": 1349,
+      "price": 1549,
       "priceExtended": null,
       "image": "/images/rooms/double-1.webp",
       "imageAlt": "Standard Double Room at Newport Hotel",
@@ -181,7 +181,7 @@
         "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
         "Textiles & toiletries: towel set (3 per guest), liquid soap and shampoo-gel dispensers, disposable slippers"
       ],
-      "price": 1399,
+      "price": 1599,
       "priceExtended": null,
       "image": "/images/rooms/double-plus-1.webp",
       "imageAlt": "Superior Double Room at Newport Hotel",
@@ -218,7 +218,7 @@
         "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
         "Textiles & toiletries: towel set (3 per guest), liquid soap and shampoo-gel dispensers, disposable slippers"
       ],
-      "price": 1449,
+      "price": 1649,
       "priceExtended": null,
       "image": "/images/rooms/apartments-1.webp",
       "imageAlt": "Standard Apartments at Newport Hotel",
@@ -266,8 +266,8 @@
         "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
         "Textiles & toiletries: towel set (3 per guest), liquid soap and shampoo-gel dispensers, disposable slippers"
       ],
-      "price": 1449,
-      "priceExtended": 1499,
+      "price": 1649,
+      "priceExtended": 1699,
       "image": "/images/rooms/family-1.webp",
       "imageAlt": "Standard Family Room at Newport Hotel",
       "gallery": [
@@ -312,8 +312,8 @@
         "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
         "Textiles & toiletries: towel set (3 per guest), liquid soap and shampoo-gel dispensers, disposable slippers"
       ],
-      "price": 1499,
-      "priceExtended": 1549,
+      "price": 1699,
+      "priceExtended": 1749,
       "image": "/images/rooms/family-semi-lux-1.webp",
       "imageAlt": "Family Junior Suite at Newport Hotel",
       "gallery": [
@@ -358,8 +358,8 @@
         "Bathroom: shower cabin, washbasin, toilet, wall cabinet, mirror, hair dryer, ventilation",
         "Textiles & toiletries: towel set (3 per guest), liquid soap and shampoo-gel dispensers, disposable slippers"
       ],
-      "price": 1549,
-      "priceExtended": 1599,
+      "price": 1749,
+      "priceExtended": 1799,
       "image": "/images/rooms/lux-1.webp",
       "imageAlt": "Family Suite at Newport Hotel",
       "gallery": [

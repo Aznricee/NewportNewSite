@@ -1,6 +1,6 @@
 const SITE_CONTACTS = {
     name: 'Newport',
-    menuBreakpoint: 992, // the same width as the burger menu media query in style.css
+    menuBreakpoint: 1120, // the same width as the burger menu media query in style.css
     email: 'newport.dnk@gmail.com',
     phones: [
         { display: '+38 095 467 69 59', tel: '+380954676959' },

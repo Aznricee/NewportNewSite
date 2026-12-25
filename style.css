@@ -354,7 +354,7 @@ body.menu-locked {
     overflow: hidden;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1120px) {
     .burger-menu-btn {
         display: flex;
     }
@@ -408,6 +408,13 @@ body.menu-locked {
         font-size: 16px;
         text-align: center;
         border-bottom: none;
+    }
+}
+
+/* Small laptops: the full menu does not fit, but the booking button stays next to the burger */
+@media (min-width: 993px) and (max-width: 1120px) {
+    .desktop-booking-button {
+        display: inline-flex;
     }
 }
 
@@ -3814,7 +3821,7 @@ body.menu-locked .header {
     background: var(--color-text-heading);
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1120px) {
     .navigation a.active:not(.mobile-booking-link) {
         padding-left: 14px;
         background: var(--color-accent-soft);

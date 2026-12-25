@@ -1,12 +1,12 @@
 {
   "_help": "text: банер над номерами і на сторінці бронювання. Порожній рядок \"\" — банер прихований. bookingWarning: показується під розрахунком вартості, якщо проживання захоплює ночі з дати from (рррр-мм-дд); порожній текст — приховано. Після оновлення цін у rooms.json очистіть обидва тексти.",
   "text": {
-    "uk": "Увага: з 25 грудня 2026 року вартість проживання в усіх категоріях номерів зростає на 200 грн за добу. Нові ціни діють для всіх ночей проживання з 25.12, у тому числі для бронювань, оформлених раніше.",
-    "en": "Please note: from 25 December 2026 the price of all room categories increases by 200 UAH per night. The new rates apply to every night from 25 December onwards, including bookings made earlier."
+    "uk": "",
+    "en": ""
   },
   "bookingWarning": {
-    "from": "2026-12-25",
-    "uk": "Частина вашого проживання припадає на період з 25.12. За ці ночі вартість буде на 200 грн за добу вищою, ніж в орієнтовному розрахунку.",
-    "en": "Part of your stay falls on or after 25 December. For those nights the price will be 200 UAH per night higher than the estimate."
+    "from": "",
+    "uk": "",
+    "en": ""
   }
 }
